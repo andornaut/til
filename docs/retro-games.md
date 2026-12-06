@@ -2266,7 +2266,6 @@ Metal Gear Solid 2 - Sons of Liberty
 Metal Gear Solid 3 - Snake Eater
 Midnight Club 3 - DUB Edition
 MLB 11 - The Show
-Need for Speed - Carbon - Collector's Edition
 Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom
 Odin Sphere
 Oni
