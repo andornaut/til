@@ -2300,14 +2300,12 @@ Spider-Man 2
 SSX 3
 Star Wars - Battlefront II
 Star Wars - The Force Unleashed
-Syphon Filter - Dark Mirror
 Tekken 5
 Tom Clancy's Splinter Cell - Chaos Theory
 Twisted Metal - Black
 Virtua Fighter 4 - Evolution
 Warriors, The
 Way of the Samurai 2
-Worms 4 - Mayhem
 X-Men Legends II - Rise of Apocalypse
 XIII
 Yakuza
