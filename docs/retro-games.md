@@ -2244,7 +2244,6 @@ Guilty Gear XX Accent Core Plus
 Gungrave
 Harvey Birdman - Attorney at Law
 Hitman - Blood Money
-Hot Shots Golf 3
 Ico
 Jak 3
 Jak and Daxter - The Precursor Legacy
