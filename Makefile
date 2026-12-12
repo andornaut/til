@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := check
 
 RUBY_IMAGE := ruby:$(shell cat .ruby-version)
-MARKDOWN_IMAGE := node:24.23.0
+MARKDOWN_IMAGE := node:24.24.0
 SHELLCHECK_IMAGE := koalaman/shellcheck:v0.11.0
 
 export RUBY_IMAGE MARKDOWN_IMAGE SHELLCHECK_IMAGE
