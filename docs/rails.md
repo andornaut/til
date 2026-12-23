@@ -1,6 +1,6 @@
 # Rails
 
-* [./Ruby](./ruby.md)
+- [./Ruby](./ruby.md)
 
 ## Common commands
 
@@ -14,7 +14,7 @@ rails runner script.rb
 
 ## Debugging
 
-* [web-console](https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-web-console-gem), [GitHub](https://github.com/rails/web-console)
+- [web-console](https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-web-console-gem), [GitHub](https://github.com/rails/web-console)
 
 ## Testing
 

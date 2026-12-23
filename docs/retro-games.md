@@ -1,130 +1,130 @@
 # Retro games
 
-* [Ansible role](https://github.com/andornaut/ansible-ctrl/tree/main/roles/games)
-* Artwork
-  * [System images (larger)](https://github.com/ruckage/es-theme-snes-mini/tree/master/art/icons_usa)
-  * [System images (smaller)](https://github.com/Vidnez/retro-systems-icons-for-GarlicOS/tree/master/system)
-  * [Thumbnails](https://thumbnails.libretro.com/)
-* [Backup & Restore Android Retro Handhelds! (Video)](https://www.youtube.com/watch?app=desktop&v=EZhlyGXCSF0)
-* [BIOS (GitHub)](https://github.com/Abdess/retrobios)
-* [BIOS (Megathread)](https://r-roms.github.io/Miscellaneous/bios-sets)
-* [Homebrew games list](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Homebrew)
-* [How to create CHD files](https://retropie.org.uk/docs/CHD-files/)
-* [MyAbandonware](https://www.myabandonware.com/)
-* [No-Intro](https://no-intro.org/)
-  * [PropeR 1g1r Collection (2024)](https://archive.org/details/proper1g1r-collection)
-  * [The Official No-Intro Convention](https://datomatic.no-intro.org/stuff/The%20Official%20No-Intro%20Convention%20(20071030).pdf)
-* [Pico-8](https://www.lexaloffle.com/pico-8.php)
-* [PortMaster](https://portmaster.games/)
-* [RetroAchievements](https://retroachievements.org/)
-* [Retro Game Corps](https://retrogamecorps.com/)
-  * [Android Emulation Starter Guide](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
-  * [Android Handheld Starter Guide (Video)](https://www.youtube.com/watch?app=desktop&v=I4mqgcDYZFo)
-  * [RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/#Options)
-* [Retro Game Talk](https://retrogametalk.com/repo/)
-* [Retro-Sanctuary](https://retro-sanctuary.com/)
-* [ROMhacking.net](https://www.romhacking.net)
-  * [ROM hack patcher (online)](https://www.romhacking.net/patch/)
-* [Romheaven](https://romheaven.com/roms)
-* [TheGamesDB](https://thegamesdb.net)
-* [/r/Roms Megathread](https://r-roms.github.io/)
-* [/v/'s Recommended Games Wiki](https://vsrecommendedgames.miraheze.org/wiki/Main_Page)
-* [Video Game Museum](https://www.video-games-museum.com/en)
-* [Vimm's Lair](https://vimm.net/)
+- [Ansible role](https://github.com/andornaut/ansible-ctrl/tree/main/roles/games)
+- Artwork
+  - [System images (larger)](https://github.com/ruckage/es-theme-snes-mini/tree/master/art/icons_usa)
+  - [System images (smaller)](https://github.com/Vidnez/retro-systems-icons-for-GarlicOS/tree/master/system)
+  - [Thumbnails](https://thumbnails.libretro.com/)
+- [Backup & Restore Android Retro Handhelds! (Video)](https://www.youtube.com/watch?app=desktop&v=EZhlyGXCSF0)
+- [BIOS (GitHub)](https://github.com/Abdess/retrobios)
+- [BIOS (Megathread)](https://r-roms.github.io/Miscellaneous/bios-sets)
+- [Homebrew games list](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Homebrew)
+- [How to create CHD files](https://retropie.org.uk/docs/CHD-files/)
+- [MyAbandonware](https://www.myabandonware.com/)
+- [No-Intro](https://no-intro.org/)
+  - [PropeR 1g1r Collection (2024)](https://archive.org/details/proper1g1r-collection)
+  - [The Official No-Intro Convention](<https://datomatic.no-intro.org/stuff/The%20Official%20No-Intro%20Convention%20(20071030).pdf>)
+- [Pico-8](https://www.lexaloffle.com/pico-8.php)
+- [PortMaster](https://portmaster.games/)
+- [RetroAchievements](https://retroachievements.org/)
+- [Retro Game Corps](https://retrogamecorps.com/)
+  - [Android Emulation Starter Guide](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
+  - [Android Handheld Starter Guide (Video)](https://www.youtube.com/watch?app=desktop&v=I4mqgcDYZFo)
+  - [RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/#Options)
+- [Retro Game Talk](https://retrogametalk.com/repo/)
+- [Retro-Sanctuary](https://retro-sanctuary.com/)
+- [ROMhacking.net](https://www.romhacking.net)
+  - [ROM hack patcher (online)](https://www.romhacking.net/patch/)
+- [Romheaven](https://romheaven.com/roms)
+- [TheGamesDB](https://thegamesdb.net)
+- [/r/Roms Megathread](https://r-roms.github.io/)
+- [/v/'s Recommended Games Wiki](https://vsrecommendedgames.miraheze.org/wiki/Main_Page)
+- [Video Game Museum](https://www.video-games-museum.com/en)
+- [Vimm's Lair](https://vimm.net/)
 
 ## Hardware
 
 ### Anbernic RG35XX+
 
-* [Anbernic official store](https://anbernic.com/)
-* [Joystick removal mod](https://makerworld.com/en/models/658135#profileId-585228)
-* [Mr.Shield Screen Protector](https://www.aliexpress.us/item/1005007478485479.html?gatewayAdapt=4itemAdapt)
-* Custom firmware (CFW):
-  * [GarlicOS on GitHub](https://github.com/GarlicOS/buildroot)
-    * [GarlicOS 2.0 (Public Alpha) announcement](https://www.patreon.com/posts/92690050)
-    * [patreon.com/blackseraph](https://www.patreon.com/cw/blackseraph) - Lead developer of GarlicOS
-  * [Knulli](https://knulli.org/)
+- [Anbernic official store](https://anbernic.com/)
+- [Joystick removal mod](https://makerworld.com/en/models/658135#profileId-585228)
+- [Mr.Shield Screen Protector](https://www.aliexpress.us/item/1005007478485479.html?gatewayAdapt=4itemAdapt)
+- Custom firmware (CFW):
+  - [GarlicOS on GitHub](https://github.com/GarlicOS/buildroot)
+    - [GarlicOS 2.0 (Public Alpha) announcement](https://www.patreon.com/posts/92690050)
+    - [patreon.com/blackseraph](https://www.patreon.com/cw/blackseraph) - Lead developer of GarlicOS
+  - [Knulli](https://knulli.org/)
 
 #### MinUI
 
-* [MinUI](https://github.com/shauninman/MinUI)
-  * [MinUI Paks](https://github.com/shauninman/MinUI/blob/main/PAKS.md)
+- [MinUI](https://github.com/shauninman/MinUI)
+  - [MinUI Paks](https://github.com/shauninman/MinUI/blob/main/PAKS.md)
 
 1. Download the "base" and "extras" zip files from [the latest MinUI release](https://github.com/shauninman/MinUI/releases). eg.
-MinUI-20240106b-4-base.zip and MinUI-20240106b-4-extras.zip
+   MinUI-20240106b-4-base.zip and MinUI-20240106b-4-extras.zip
 1. Unzip the base zip file, and then:
    1. Copy rg35xx/dmenu.bin to the root of one of the unlabelled partitions (I'm not sure which one, but there are only a couple and the file is small anyway) of the stock Anbernic sdcard in the TF1 port
    1. Copy Bios/ MinUI.zip and Roms/ to the root of the sdcard in the TF2 port
 1. Unzip the extras zip file, and then:
-   1. Delete all sub-folders of Emus/ and Tools/ *except* rg35xxplus/
-   1. Delete all sub-folders of Emus/rg35xxplus/ *except* GG.pak/ and PCE.pak/
-   1. Delete all sub-folders of Bios/ *except* GG/
+   1. Delete all sub-folders of Emus/ and Tools/ _except_ rg35xxplus/
+   1. Delete all sub-folders of Emus/rg35xxplus/ _except_ GG.pak/ and PCE.pak/
+   1. Delete all sub-folders of Bios/ _except_ GG/
    1. Copy Bios/ Emus/ and Tools/ folders to the root of the sdcard in the TF2 port
 1. Copy additional BIOS and Roms files to the system-specific sub-folders of the Bios/ and Roms/ folders on the sdcard in the TF2 port
 
 ##### Notes
 
-* MinUI maps Roms to Bios' to Emus by the system abbreviation, which is included in parenthesis in sub-folders of the Roms/ folder. eg. `Roms/Sega Game Gear (GG)/` maps to `Bios/GG` and to `Emus/rg35xxplus/GG.pak`
-* MinUI cannot unzip 7z files, so prefer uncompressed Roms or zip files
+- MinUI maps Roms to Bios' to Emus by the system abbreviation, which is included in parenthesis in sub-folders of the Roms/ folder. eg. `Roms/Sega Game Gear (GG)/` maps to `Bios/GG` and to `Emus/rg35xxplus/GG.pak`
+- MinUI cannot unzip 7z files, so prefer uncompressed Roms or zip files
 
 #### Mustard OS / muOS
 
-* [muOS](https://muos.dev/)
-  * [Help (Documentation)](https://muos.dev/docs/support)
-  * Pico-8
-  * [PortMaster](https://muos.dev/installation/portmaster)
-* [muOS Artwork](https://github.com/antiKk/muOS-Artwork)
-* [muOS Discord](https://discord.gg/muos)
-* [muOS GitHub](https://github.com/MustardOS/)
-  * [antiKk's Overlays](https://github.com/antiKk/muOS-Overlays)
-  * [mugwomp93's Overlays](https://github.com/mugwomp93/muOS_Customization)
-  * [Themes](https://github.com/MustardOS/theme)
+- [muOS](https://muos.dev/)
+  - [Help (Documentation)](https://muos.dev/docs/support)
+  - Pico-8
+  - [PortMaster](https://muos.dev/installation/portmaster)
+- [muOS Artwork](https://github.com/antiKk/muOS-Artwork)
+- [muOS Discord](https://discord.gg/muos)
+- [muOS GitHub](https://github.com/MustardOS/)
+  - [antiKk's Overlays](https://github.com/antiKk/muOS-Overlays)
+  - [mugwomp93's Overlays](https://github.com/mugwomp93/muOS_Customization)
+  - [Themes](https://github.com/MustardOS/theme)
 
-Category | Path
---- | ---
-Retroarch config | `/MUOS/info/config/retroarch.cfg`
-ROMs | `/ROMS/`
-Saves | `/MUOS/save/file/`
-Save states | `/MUOS/save/state/`
+| Category         | Path                              |
+| ---------------- | --------------------------------- |
+| Retroarch config | `/MUOS/info/config/retroarch.cfg` |
+| ROMs             | `/ROMS/`                          |
+| Saves            | `/MUOS/save/file/`                |
+| Save states      | `/MUOS/save/state/`               |
 
 ##### Keyboard shortcuts
 
-Key | Description
---- | ---
-L1 L2 R1 R2 Power | Reboot
-Menu Start | Exit
-Menu X | Toggle RetroArch menu
-Menu Y | Toggle FPS
-Menu L1 | Slow motion
-Menu L2 | Save state
-Menu R1 | Fast forward
-Menu R2 | Load last state
-Menu Vol Up/Down | Increase/Decrease brightness
-Menu L1 | Exit DraStic
+| Key               | Description                  |
+| ----------------- | ---------------------------- |
+| L1 L2 R1 R2 Power | Reboot                       |
+| Menu Start        | Exit                         |
+| Menu X            | Toggle RetroArch menu        |
+| Menu Y            | Toggle FPS                   |
+| Menu L1           | Slow motion                  |
+| Menu L2           | Save state                   |
+| Menu R1           | Fast forward                 |
+| Menu R2           | Load last state              |
+| Menu Vol Up/Down  | Increase/Decrease brightness |
+| Menu L1           | Exit DraStic                 |
 
 ### Analogue Pocket
 
-* [Analogue.co](https://www.analogue.co/)
-  * [Manual](https://assets.analogue.co/pdf/f48dbccc2a7c529e3ef677db3b4ab9d8/Analogue+Pocket+User+Manual+v1.2.pdf)
-* [openFPGA Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
-* [Pocket Sync](https://github.com/neil-morrison44/pocket-sync) - GUI tool to update openFPGA cores, and manage save states, save files, and screenshots
-* [Analogue Pocket Updater Utility](https://github.com/mattpannella/pupdate) - CLI tool to update openFPGA cores and firmware
+- [Analogue.co](https://www.analogue.co/)
+  - [Manual](https://assets.analogue.co/pdf/f48dbccc2a7c529e3ef677db3b4ab9d8/Analogue+Pocket+User+Manual+v1.2.pdf)
+- [openFPGA Cores Inventory](https://openfpga-cores-inventory.github.io/analogue-pocket/)
+- [Pocket Sync](https://github.com/neil-morrison44/pocket-sync) - GUI tool to update openFPGA cores, and manage save states, save files, and screenshots
+- [Analogue Pocket Updater Utility](https://github.com/mattpannella/pupdate) - CLI tool to update openFPGA cores and firmware
 
 ### Miyoo Mini+
 
-* [Miyoo official store on AliExpress](https://miyoo.aliexpress.com/store/1101949807?shopId=1101949807)
-* [Pico-8 wrapper](https://github.com/XK9274/pico-8-wrapper-miyoo)
-* [Ports Collection](https://github.com/OnionUI/Ports-Collection)
-* [/r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
-* Custom firmware (CFW):
-  * [Allium](https://github.com/goweiwen/Allium)
-  * [MinUI](https://github.com/shauninman/MinUI)
+- [Miyoo official store on AliExpress](https://miyoo.aliexpress.com/store/1101949807?shopId=1101949807)
+- [Pico-8 wrapper](https://github.com/XK9274/pico-8-wrapper-miyoo)
+- [Ports Collection](https://github.com/OnionUI/Ports-Collection)
+- [/r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
+- Custom firmware (CFW):
+  - [Allium](https://github.com/goweiwen/Allium)
+  - [MinUI](https://github.com/shauninman/MinUI)
 
 #### OnionOS
 
-* [OnionOS](https://github.com/OnionUI/Onion)
-  * [OnionOS emulators](https://onionui.github.io/docs/emulators)
-  * [OnionOS ports collection](https://onionui.github.io/docs/ports)
+- [OnionOS](https://github.com/OnionUI/Onion)
+  - [OnionOS emulators](https://onionui.github.io/docs/emulators)
+  - [OnionOS ports collection](https://onionui.github.io/docs/ports)
 
 ##### Boxart
 
@@ -132,12 +132,12 @@ Add boxart or screenshots to `/mnt/SDCARD/Roms/<Emulator>/Imgs/` eg. `/mnt/SDCAR
 
 ##### Enable FTP server
 
-* [/r/MiyooMini](https://www.reddit.com/r/MiyooMini/comments/11uzlrw/fyi_you_can_enable_ftp_on_the_miyoo_mini_to_copy/)
+- [/r/MiyooMini](https://www.reddit.com/r/MiyooMini/comments/11uzlrw/fyi_you_can_enable_ftp_on_the_miyoo_mini_to_copy/)
 
 1. Navigate to: Apps > Package Manager > Apps
 1. Install the "Terminal" app
 1. Navigate to: Apps > Terminal
-1. Use the on-screen keyboard to enter ```tcpsvd -vE 0.0.0.0 21 ftpd -w /```, then hit `enter`
+1. Use the on-screen keyboard to enter `tcpsvd -vE 0.0.0.0 21 ftpd -w /`, then hit `enter`
 
 ##### RetroArch Core BIOS files
 
@@ -151,17 +151,17 @@ Add boxart or screenshots to `/mnt/SDCARD/Roms/<Emulator>/Imgs/` eg. `/mnt/SDCAR
 
 ### Retroid Pocket Flip 2
 
-* [DIY Screen Replacement! (Video)](https://www.youtube.com/live/LiaTAjsIKEs)
-* [Obtainium-Emulation-Pack](https://github.com/RJNY/Obtainium-Emulation-Pack)
-* [(Unofficial) stock firmware](https://github.com/TheGammaSqueeze/Retroid_Pocket_Stock_Firmware)
+- [DIY Screen Replacement! (Video)](https://www.youtube.com/live/LiaTAjsIKEs)
+- [Obtainium-Emulation-Pack](https://github.com/RJNY/Obtainium-Emulation-Pack)
+- [(Unofficial) stock firmware](https://github.com/TheGammaSqueeze/Retroid_Pocket_Stock_Firmware)
 
 #### Setup
 
 1. Follow these guides:
 
-* [Android Emulation Starter Guide](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
-* [Android Handheld Starter Guide (Video)](https://www.youtube.com/watch?app=desktop&v=I4mqgcDYZFo)
-* [RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/#Options)
+- [Android Emulation Starter Guide](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
+- [Android Handheld Starter Guide (Video)](https://www.youtube.com/watch?app=desktop&v=I4mqgcDYZFo)
+- [RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/#Options)
 
 1. Copy [these custom-systems XMLs](https://github.com/GlazedBelmont/es-de-android-custom-systems) to `/mnt/sdcard/ES-DE/custom_systems/`
 2. Create these folders on the removable sdcard (e.g.: `/storage/78DC-BF74/`):
@@ -171,11 +171,11 @@ AZAHAR
 BIOS
 DOLPHIN
 ES-DE
-└──downloaded_media 
+└──downloaded_media
 NETHERSX2
 RETROARCH
 ├──saves
-└──states 
+└──states
 ROMS
 ```
 
@@ -185,12 +185,12 @@ ROMS
 
 #### RetroArch on stock Android
 
-Category | Path
---- | ---
-retroarch.cfg | `/storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg` (or `/storage/emulated/0/RetroArch/` if RetroArch is granted all-files access)
-Per-core overrides | `<config dir>/config/<library_name>/<library_name>.cfg` and `.opt`
-Cores | in-app Core Updater, or the Android buildbot: `https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/<core>_libretro_android.so.zip` (ABI `arm64-v8a` for the Snapdragon 865, not the kernel `aarch64` the desktop uses)
-Core `.info` set | `https://buildbot.libretro.com/assets/frontend/info.zip`
+| Category           | Path                                                                                                                                                                                                                              |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| retroarch.cfg      | `/storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg` (or `/storage/emulated/0/RetroArch/` if RetroArch is granted all-files access)                                                                       |
+| Per-core overrides | `<config dir>/config/<library_name>/<library_name>.cfg` and `.opt`                                                                                                                                                                |
+| Cores              | in-app Core Updater, or the Android buildbot: `https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/<core>_libretro_android.so.zip` (ABI `arm64-v8a` for the Snapdragon 865, not the kernel `aarch64` the desktop uses) |
+| Core `.info` set   | `https://buildbot.libretro.com/assets/frontend/info.zip`                                                                                                                                                                          |
 
 The saves, states, playlists, thumbnails, shader and system (BIOS) directories are all relocatable to the
 removable sdcard via Settings>Directory; the folder layout above puts them under `RETROARCH/`. Cores
@@ -233,14 +233,14 @@ GameCube and PS2 run in standalone apps, launched from ES-DE, not as libretro pl
 Config is plain `.ini` in accessible storage (`adb`-writable), under
 `/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Config/` (`Dolphin.ini`, `GFX.ini`).
 
-Setting | Value
---- | ---
-Graphics backend | Vulkan (Adreno 650)
-Internal resolution | 2x (1280x1056); 3x is crisper but a few demanding titles dip (Rogue Leader, F-Zero GX)
-Backend multithreading | on
-Wait for shaders before starting | on (avoids first-run stutter)
-Color correction | on
-ISO path | sdcard `ROMS/gc`, recursive
+| Setting                          | Value                                                                                  |
+| -------------------------------- | -------------------------------------------------------------------------------------- |
+| Graphics backend                 | Vulkan (Adreno 650)                                                                    |
+| Internal resolution              | 2x (1280x1056); 3x is crisper but a few demanding titles dip (Rogue Leader, F-Zero GX) |
+| Backend multithreading           | on                                                                                     |
+| Wait for shaders before starting | on (avoids first-run stutter)                                                          |
+| Color correction                 | on                                                                                     |
+| ISO path                         | sdcard `ROMS/gc`, recursive                                                            |
 
 ##### PS2: ARMSX2
 
@@ -278,10 +278,10 @@ fork and has to be repointed to `xyz.aethersx2.tturnip/xyz.aethersx2.android.Emu
 
 ### Xbox Series
 
-* [gamr13.github.io](https://gamr13.github.io/)
-* [Discord - Xbox Emulation Hub](https://discord.com/channels/1007582798598647889/1007590400220991549)
-* [Install guide video (YouTube)](https://www.youtube.com/watch?v=boHTJj8rDe0)
-* [Install guide video (YouTube)](https://www.youtube.com/watch?v=dV9GyKicrAg) (older)
+- [gamr13.github.io](https://gamr13.github.io/)
+- [Discord - Xbox Emulation Hub](https://discord.com/channels/1007582798598647889/1007590400220991549)
+- [Install guide video (YouTube)](https://www.youtube.com/watch?v=boHTJj8rDe0)
+- [Install guide video (YouTube)](https://www.youtube.com/watch?v=dV9GyKicrAg) (older)
 
 #### USB disk drive permissions
 
@@ -307,28 +307,28 @@ sed -i 's/\(kiosk_mode_enable\s*=\).*/\1 "false"/g' ${configFile}
 
 #### Fix "Failed to load content" error
 
-* Try deleting and recreating the Playlist
-* Try using unzipped (uncompressed) ROM files
+- Try deleting and recreating the Playlist
+- Try using unzipped (uncompressed) ROM files
 
 ## EmulationStation (ES-DE)
 
-* [ES Applauncher](https://github.com/schattenphoenix/es_applauncher)
-* [ES-DE](https://es-de.org/)
-* [es-de-android-custom-systems](https://github.com/GlazedBelmont/es-de-android-custom-systems)
-* [ES-DE Android Apps](https://github.com/BinaryQuantumSoul/esde_android_apps)
-  * [Android FAQ](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ-ANDROID.md?ref_type=heads#every-time-i-reboot-my-device-es-de-is-starting-the-onboarding-process-why-is-this-happening)
-* [ES-DE on Android Guide: My Favorite Launcher! (Video)](https://www.youtube.com/watch?v=X-bVwlMwobE)
+- [ES Applauncher](https://github.com/schattenphoenix/es_applauncher)
+- [ES-DE](https://es-de.org/)
+- [es-de-android-custom-systems](https://github.com/GlazedBelmont/es-de-android-custom-systems)
+- [ES-DE Android Apps](https://github.com/BinaryQuantumSoul/esde_android_apps)
+  - [Android FAQ](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ-ANDROID.md?ref_type=heads#every-time-i-reboot-my-device-es-de-is-starting-the-onboarding-process-why-is-this-happening)
+- [ES-DE on Android Guide: My Favorite Launcher! (Video)](https://www.youtube.com/watch?v=X-bVwlMwobE)
 
 ## RetroArch
 
-* [Keyboard bindings for Menus/UI](https://docs.libretro.com/guides/input-and-controls/#menu-controls)
-* [Libretro](https://www.libretro.com/)
-  * [Docs](https://docs.libretro.com/)
-* [RetroArch on Flathub](https://flathub.org/apps/org.libretro.RetroArch)
-* [RGC: RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
-* [RGC: Shaders and Overlays on Retro Handhelds](https://retrogamecorps.com/2024/09/01/guide-shaders-and-overlays-on-retro-handhelds/)
-  * [RGC Overlay Pack](https://github.com/retrogamecorps/RGC-Overlay-Pack/releases)
-* [/r/RetroArch](https://www.reddit.com/r/RetroArch/)
+- [Keyboard bindings for Menus/UI](https://docs.libretro.com/guides/input-and-controls/#menu-controls)
+- [Libretro](https://www.libretro.com/)
+  - [Docs](https://docs.libretro.com/)
+- [RetroArch on Flathub](https://flathub.org/apps/org.libretro.RetroArch)
+- [RGC: RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
+- [RGC: Shaders and Overlays on Retro Handhelds](https://retrogamecorps.com/2024/09/01/guide-shaders-and-overlays-on-retro-handhelds/)
+  - [RGC Overlay Pack](https://github.com/retrogamecorps/RGC-Overlay-Pack/releases)
+- [/r/RetroArch](https://www.reddit.com/r/RetroArch/)
 
 ### Ansible
 
@@ -361,7 +361,7 @@ under `~/.var/app/org.libretro.RetroArch/config/retroarch`, so a host can mount 
 **Cores come from the buildbot, not the in-app Core Updater.** Libretro cores are packaged for neither apt
 nor flatpak, and the in-app updater is one manual download per core per host. They are the same artifacts:
 `https://buildbot.libretro.com/nightly/linux/<arch>/latest/<core>_libretro.so.zip`, where `<arch>` is the
-*kernel* name (`x86_64`, `aarch64`), not the Debian one. The buildbot rebuilds every core nightly, so pull a
+_kernel_ name (`x86_64`, `aarch64`), not the Debian one. The buildbot rebuilds every core nightly, so pull a
 core once and leave it: re-downloading on a schedule swaps a working core for an untested nightly. Delete a
 core's `.so` to force a fresh build.
 
@@ -380,20 +380,20 @@ that does not gets a visible folder and no `.m3u`, because a hidden folder would
 launch. Every disc of a game uses the same container format (all `.chd`, or all `.rvz` on GameCube);
 never mix formats within one game.
 
-System | Core | Multi-disc layout
---- | --- | ---
-Sony - PlayStation | Beetle PSX HW | hidden `.Game/` dir + `.m3u`, `.chd`
-Sony - PlayStation 2 | LRPS2 | hidden `.Game/` dir + `.m3u`, `.chd`
-Sega - Saturn | Beetle Saturn | hidden `.Game/` dir + `.m3u`, `.chd`
-Sega - Dreamcast | Flycast | hidden `.Game/` dir + `.m3u`, `.chd`
-Sega - Mega-CD - Sega CD | Genesis Plus GX | hidden `.Game/` dir + `.m3u`, `.chd`
-NEC - PC Engine CD - TurboGrafx-CD | Beetle PCE | hidden `.Game/` dir + `.m3u`, `.chd`
-SNK - Neo Geo CD | NeoCD | single-disc only; no `.m3u` (neocd does not list it), `.chd`
-SNK - Neo Geo | FinalBurn Neo | not disc-based; one `.zip` romset per game
-The 3DO Company - 3DO | Opera | visible `Game/` dir, no `.m3u`, `.chd`
-Nintendo - GameCube | Dolphin | visible `Game/` dir, no `.m3u`, `.rvz`
-Sony - PlayStation Portable | PPSSPP | **cannot swap**: one root `.chd` per disc, loaded separately
-Cartridge systems | (various) | single file, no multi-disc
+| System                             | Core            | Multi-disc layout                                            |
+| ---------------------------------- | --------------- | ------------------------------------------------------------ |
+| Sony - PlayStation                 | Beetle PSX HW   | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| Sony - PlayStation 2               | LRPS2           | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| Sega - Saturn                      | Beetle Saturn   | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| Sega - Dreamcast                   | Flycast         | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| Sega - Mega-CD - Sega CD           | Genesis Plus GX | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| NEC - PC Engine CD - TurboGrafx-CD | Beetle PCE      | hidden `.Game/` dir + `.m3u`, `.chd`                         |
+| SNK - Neo Geo CD                   | NeoCD           | single-disc only; no `.m3u` (neocd does not list it), `.chd` |
+| SNK - Neo Geo                      | FinalBurn Neo   | not disc-based; one `.zip` romset per game                   |
+| The 3DO Company - 3DO              | Opera           | visible `Game/` dir, no `.m3u`, `.chd`                       |
+| Nintendo - GameCube                | Dolphin         | visible `Game/` dir, no `.m3u`, `.rvz`                       |
+| Sony - PlayStation Portable        | PPSSPP          | **cannot swap**: one root `.chd` per disc, loaded separately |
+| Cartridge systems                  | (various)       | single file, no multi-disc                                   |
 
 The `.m3u` lists each disc with a path relative to itself, pointing into the hidden `.Game/`
 subdirectory.
@@ -402,7 +402,7 @@ subdirectory.
 
 **PPSSPP does not read `.m3u`, and this cannot be fixed from the frontend.** Its
 `supported_extensions` are `elf|iso|cso|prx|pbp|chd`, and it sets `need_fullpath`, so RetroArch hands
-the core the `.m3u` *path* rather than expanding the playlist itself. The core's loader has no m3u
+the core the `.m3u` _path_ rather than expanding the playlist itself. The core's loader has no m3u
 parser and rejects it:
 
 ```json
@@ -428,7 +428,7 @@ formed dump, never padding or truncating it into alignment.
 
 This library therefore does not carry multi-disc PSP titles: manually loading a second entry
 mid-playthrough is a worse experience than the game is worth, so a 2-UMD title is skipped and the gap
-filled from another system where possible. Note the libretro thumbnail repo *does* publish per-disc
+filled from another system where possible. Note the libretro thumbnail repo _does_ publish per-disc
 art plus a base (m3u-labelled) entry for such titles, e.g.
 `Legend of Heroes - Trails in the Sky - Second Chapter (Europe) (PSN) (Disc 1|2).png`, and that base
 entry is for frontends whose PSP core can swap, and is not evidence that this one can.
@@ -445,42 +445,42 @@ which may occur if RetroArch crashes before it is able to clean up.
 
 ### Cores
 
-* Emulation General Wiki
-* [Retro Game Corps - Recommended RetroArch classic cores](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
+- Emulation General Wiki
+- [Retro Game Corps - Recommended RetroArch classic cores](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/#RetroArch)
 
-Platform | Desktop core (x64) | Retroid Pocket Flip 2 (Android)
---- | --- | ---
-Arcade | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/) | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)
-Atari - 2600 | [Stella](https://docs.libretro.com/library/stella/) | [Stella](https://docs.libretro.com/library/stella/)
-Atari - 7800 | [ProSystem](https://docs.libretro.com/library/prosystem/) | [ProSystem](https://docs.libretro.com/library/prosystem/)
-Atari - Jaguar | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/) | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/)
-Atari - Lynx | [Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/) | [Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/)
-NEC - PC Engine - TurboGrafx 16 (PCE) | Beetle PCE | Beetle PCE
-NEC - PC Engine CD - TurboGrafx-CD (PCECD) | Beetle PCE | Beetle PCE
-Nintendo - Game Boy (GB) | [Gambatte](https://docs.libretro.com/library/gambatte/) | [Gambatte](https://docs.libretro.com/library/gambatte/)
-Nintendo - Game Boy Advance (GBA) | [mGBA](https://docs.libretro.com/library/mgba/) | [mGBA](https://docs.libretro.com/library/mgba/)
-Nintendo - Game Boy Color (GBC) | [Gambatte](https://docs.libretro.com/library/gambatte/) | [Gambatte](https://docs.libretro.com/library/gambatte/)
-Nintendo - GameCube (GCN) | [Dolphin](https://docs.libretro.com/library/dolphin/) | [Dolphin](https://dolphin-emu.org/) (Standalone: the libretro core crashes on load on Android)
-Nintendo - Nintendo 3DS (3DS) | [Azahar](https://github.com/azahar-emu/azahar) | [Azahar](https://github.com/azahar-emu/azahar)
-Nintendo - Nintendo 64 (N64) | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/) + [ParaLLEl-RDP/RSP](https://github.com/Themaister/parallel-rdp) (Vulkan) | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/) + GLideN64 (HLE)
-Nintendo - Nintendo DS (NDS) | [melonDS DS](https://docs.libretro.com/library/melonds_ds/) | [melonDS DS](https://docs.libretro.com/library/melonds_ds/)
-Nintendo - Nintendo Entertainment System (FC, NES) | [Mesen](https://docs.libretro.com/library/mesen/) | [Mesen](https://docs.libretro.com/library/mesen/)
-Nintendo - Super Nintendo Entertainment System (SFC, SNES) | [Snes9x](https://docs.libretro.com/library/snes9x/) | [Snes9x](https://docs.libretro.com/library/snes9x/)
-Pico-8 | [Retro8](https://github.com/Jakz/retro8) ||
-Sega - 32X | [PicoDrive](https://docs.libretro.com/library/picodrive/) | [PicoDrive](https://docs.libretro.com/library/picodrive/)
-Sega - Dreamcast (DC) | [Flycast](https://docs.libretro.com/library/flycast/) | [Flycast](https://docs.libretro.com/library/flycast/)
-Sega - Game Gear (GG) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)
-Sega - Master System - Mark III (MS) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)
-Sega - Mega-CD - Sega CD | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) ([PicoDrive](https://docs.libretro.com/library/picodrive/) for `Night Trap (USA) (Sega CD 32X) (RE-1)`, see below) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)
-Sega - Mega Drive - Genesis (MD) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)
-Sega - Saturn (SS) | [Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/) | [YabaSanshiro](https://docs.libretro.com/library/yabasanshiro/)
-SNK - Neo Geo | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/) | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)
-SNK - Neo Geo CD | NeoCD | NeoCD
-SNK - Neo Geo Pocket Color (NGPC) | [Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | [Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/)
-Sony - PlayStation (PSX) | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/) ([Beetle PSX](https://docs.libretro.com/library/beetle_psx/) on Xbox Series) | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/)
-Sony - PlayStation 2 (PS2) | [PCSX2](https://docs.libretro.com/library/pcsx2/) | [ARMSX2](https://github.com/ARMSX2/ARMSX2) (Standalone), with [NetherSX2-Turnip](https://github.com/nckstwrt/NetherSX2-Turnip) kept as the fallback
-Sony - PlayStation Portable (PSP) | [PPSSPP](https://docs.libretro.com/library/ppsspp/) | [PPSSPP](https://docs.libretro.com/library/ppsspp/)
-The 3DO Company - 3DO | [Opera](https://docs.libretro.com/library/opera/) | [Opera](https://docs.libretro.com/library/opera/)
+| Platform                                                   | Desktop core (x64)                                                                                                                                                                       | Retroid Pocket Flip 2 (Android)                                                                                                                     |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Arcade                                                     | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)                                                                                                                                | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)                                                                                           |
+| Atari - 2600                                               | [Stella](https://docs.libretro.com/library/stella/)                                                                                                                                      | [Stella](https://docs.libretro.com/library/stella/)                                                                                                 |
+| Atari - 7800                                               | [ProSystem](https://docs.libretro.com/library/prosystem/)                                                                                                                                | [ProSystem](https://docs.libretro.com/library/prosystem/)                                                                                           |
+| Atari - Jaguar                                             | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/)                                                                                                                      | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/)                                                                                 |
+| Atari - Lynx                                               | [Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/)                                                                                                                            | [Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/)                                                                                       |
+| NEC - PC Engine - TurboGrafx 16 (PCE)                      | Beetle PCE                                                                                                                                                                               | Beetle PCE                                                                                                                                          |
+| NEC - PC Engine CD - TurboGrafx-CD (PCECD)                 | Beetle PCE                                                                                                                                                                               | Beetle PCE                                                                                                                                          |
+| Nintendo - Game Boy (GB)                                   | [Gambatte](https://docs.libretro.com/library/gambatte/)                                                                                                                                  | [Gambatte](https://docs.libretro.com/library/gambatte/)                                                                                             |
+| Nintendo - Game Boy Advance (GBA)                          | [mGBA](https://docs.libretro.com/library/mgba/)                                                                                                                                          | [mGBA](https://docs.libretro.com/library/mgba/)                                                                                                     |
+| Nintendo - Game Boy Color (GBC)                            | [Gambatte](https://docs.libretro.com/library/gambatte/)                                                                                                                                  | [Gambatte](https://docs.libretro.com/library/gambatte/)                                                                                             |
+| Nintendo - GameCube (GCN)                                  | [Dolphin](https://docs.libretro.com/library/dolphin/)                                                                                                                                    | [Dolphin](https://dolphin-emu.org/) (Standalone: the libretro core crashes on load on Android)                                                      |
+| Nintendo - Nintendo 3DS (3DS)                              | [Azahar](https://github.com/azahar-emu/azahar)                                                                                                                                           | [Azahar](https://github.com/azahar-emu/azahar)                                                                                                      |
+| Nintendo - Nintendo 64 (N64)                               | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/) + [ParaLLEl-RDP/RSP](https://github.com/Themaister/parallel-rdp) (Vulkan)                                             | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/) + GLideN64 (HLE)                                                                 |
+| Nintendo - Nintendo DS (NDS)                               | [melonDS DS](https://docs.libretro.com/library/melonds_ds/)                                                                                                                              | [melonDS DS](https://docs.libretro.com/library/melonds_ds/)                                                                                         |
+| Nintendo - Nintendo Entertainment System (FC, NES)         | [Mesen](https://docs.libretro.com/library/mesen/)                                                                                                                                        | [Mesen](https://docs.libretro.com/library/mesen/)                                                                                                   |
+| Nintendo - Super Nintendo Entertainment System (SFC, SNES) | [Snes9x](https://docs.libretro.com/library/snes9x/)                                                                                                                                      | [Snes9x](https://docs.libretro.com/library/snes9x/)                                                                                                 |
+| Pico-8                                                     | [Retro8](https://github.com/Jakz/retro8)                                                                                                                                                 |                                                                                                                                                     |
+| Sega - 32X                                                 | [PicoDrive](https://docs.libretro.com/library/picodrive/)                                                                                                                                | [PicoDrive](https://docs.libretro.com/library/picodrive/)                                                                                           |
+| Sega - Dreamcast (DC)                                      | [Flycast](https://docs.libretro.com/library/flycast/)                                                                                                                                    | [Flycast](https://docs.libretro.com/library/flycast/)                                                                                               |
+| Sega - Game Gear (GG)                                      | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                                                                    | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                               |
+| Sega - Master System - Mark III (MS)                       | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                                                                    | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                               |
+| Sega - Mega-CD - Sega CD                                   | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) ([PicoDrive](https://docs.libretro.com/library/picodrive/) for `Night Trap (USA) (Sega CD 32X) (RE-1)`, see below) | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                               |
+| Sega - Mega Drive - Genesis (MD)                           | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                                                                    | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                                                                               |
+| Sega - Saturn (SS)                                         | [Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/)                                                                                                                        | [YabaSanshiro](https://docs.libretro.com/library/yabasanshiro/)                                                                                     |
+| SNK - Neo Geo                                              | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)                                                                                                                                | [FinalBurn Neo](https://docs.libretro.com/library/fbneo/)                                                                                           |
+| SNK - Neo Geo CD                                           | NeoCD                                                                                                                                                                                    | NeoCD                                                                                                                                               |
+| SNK - Neo Geo Pocket Color (NGPC)                          | [Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/)                                                                                                                        | [Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/)                                                                                   |
+| Sony - PlayStation (PSX)                                   | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/) ([Beetle PSX](https://docs.libretro.com/library/beetle_psx/) on Xbox Series)                                           | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/)                                                                                   |
+| Sony - PlayStation 2 (PS2)                                 | [PCSX2](https://docs.libretro.com/library/pcsx2/)                                                                                                                                        | [ARMSX2](https://github.com/ARMSX2/ARMSX2) (Standalone), with [NetherSX2-Turnip](https://github.com/nckstwrt/NetherSX2-Turnip) kept as the fallback |
+| Sony - PlayStation Portable (PSP)                          | [PPSSPP](https://docs.libretro.com/library/ppsspp/)                                                                                                                                      | [PPSSPP](https://docs.libretro.com/library/ppsspp/)                                                                                                 |
+| The 3DO Company - 3DO                                      | [Opera](https://docs.libretro.com/library/opera/)                                                                                                                                        | [Opera](https://docs.libretro.com/library/opera/)                                                                                                   |
 
 #### Desktop vs. Flip 2: why they differ where they do
 
@@ -489,20 +489,20 @@ is a **Snapdragon 865** (2020 flagship, ~55% of an 8 Gen 2's single-core score, 
 of these cores is bound by), so it cannot, and three rows diverge. Everywhere else the accuracy core is free and
 both run the same one.
 
-Platform | Diverges because
---- | ---
-Saturn | Beetle Saturn has **no dynamic recompiler**: it interprets both SH-2s. A Snapdragon 855+ cannot hold full speed on it. Not a close call.
-N64 | ParaLLEl-RDP is a Vulkan compute renderer needing `VK_KHR_8bit_storage`, which **no Adreno driver exposes**. Reported at ~1fps even on a Snapdragon 8 Elite. A hard blocker, not a performance question: the Flip 2 stays on GLideN64 HLE.
-PS2 | LRPS2 is x86_64-only; its recompiler has no ARM target and no Android build exists. ARMSX2 ships an ARM64 recompiler, but its libretro core is built for Linux arm64 only, so PS2 stays a standalone app here.
+| Platform | Diverges because                                                                                                                                                                                                                           |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Saturn   | Beetle Saturn has **no dynamic recompiler**: it interprets both SH-2s. A Snapdragon 855+ cannot hold full speed on it. Not a close call.                                                                                                   |
+| N64      | ParaLLEl-RDP is a Vulkan compute renderer needing `VK_KHR_8bit_storage`, which **no Adreno driver exposes**. Reported at ~1fps even on a Snapdragon 8 Elite. A hard blocker, not a performance question: the Flip 2 stays on GLideN64 HLE. |
+| PS2      | LRPS2 is x86_64-only; its recompiler has no ARM target and no Android build exists. ARMSX2 ships an ARM64 recompiler, but its libretro core is built for Linux arm64 only, so PS2 stays a standalone app here.                             |
 
 #### One game runs on a core other than its system's
 
 A system's core covers every game in its directory, with one exception, expressed as a `game_cores`
 entry in `games_retroarch_systems` rather than by moving the file:
 
-Game | Directory | Core | Why
---- | --- | --- | ---
-`Night Trap (USA) (Sega CD 32X) (RE-1)` | Sega - Mega-CD - Sega CD | PicoDrive | The 1994 re-release is a Sega CD disc that also requires the 32X, which it uses to widen the video window and deepen the palette. Genesis Plus GX does not emulate the 32X; PicoDrive does.
+| Game                                    | Directory                | Core      | Why                                                                                                                                                                                         |
+| --------------------------------------- | ------------------------ | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Night Trap (USA) (Sega CD 32X) (RE-1)` | Sega - Mega-CD - Sega CD | PicoDrive | The 1994 re-release is a Sega CD disc that also requires the 32X, which it uses to widen the video window and deepen the palette. Genesis Plus GX does not emulate the 32X; PicoDrive does. |
 
 It stays in the Sega CD directory because Redump and libretro both catalogue it there, and that is
 where its art resolves: the 32X thumbnail repository publishes no Night Trap at all. Only the
@@ -532,7 +532,7 @@ trade.
 
 #### System specific cores
 
-* [ScummVM](https://docs.libretro.com/library/scummvm/)
+- [ScummVM](https://docs.libretro.com/library/scummvm/)
 
 #### Pico-8
 
@@ -556,10 +556,10 @@ builtin_imageviewer_enable = "false"
 The two Neo Geo systems are unrelated as far as RetroArch is concerned, and only one of them is an
 arcade library:
 
-System | Core | Content | Naming
---- | --- | --- | ---
-`SNK - Neo Geo` | fbneo | MVS arcade romsets (`.zip`) | short MAME romset id (`mslug3.zip`)
-`SNK - Neo Geo CD` | neocd | Redump discs (`.chd`) | normal Redump titles
+| System             | Core  | Content                     | Naming                              |
+| ------------------ | ----- | --------------------------- | ----------------------------------- |
+| `SNK - Neo Geo`    | fbneo | MVS arcade romsets (`.zip`) | short MAME romset id (`mslug3.zip`) |
+| `SNK - Neo Geo CD` | neocd | Redump discs (`.chd`)       | normal Redump titles                |
 
 `SNK - Neo Geo` is the **only** system here whose filenames are not No-Intro/Redump titles, because
 fbneo identifies a romset by its arcade id rather than its name. That would leave the playlist reading
@@ -570,7 +570,7 @@ the romset. Thumbnails are therefore keyed to the **mapped title**, not the file
 same SMB-safe rewrites as everything else (`Ganryu _ Musashi Ganryuki.png`).
 
 BIOS: the cartridge BIOS is `neogeo.zip`, in the BIOS set's `fbneo/` subdir. Neo Geo CD needs a
-*different* BIOS, in `neocd/`; the fbneo set does not include it. The 1999+ Neo Geo library never came
+_different_ BIOS, in `neocd/`; the fbneo set does not include it. The 1999+ Neo Geo library never came
 to CD, which is why both systems exist rather than one.
 
 #### Zipped ROMs and `block_extract`
@@ -580,9 +580,9 @@ why cores that do not list `zip` among their extensions still play zipped ROMs. 
 **`block_extract`** is the exception, and is handed the archive untouched. Two cores here set it, and
 they pull in opposite directions:
 
-* **Dolphin** cannot open a zip: a zipped GameCube ROM does not fail politely, it segfaults RetroArch
+- **Dolphin** cannot open a zip: a zipped GameCube ROM does not fail politely, it segfaults RetroArch
   (`Failed to load content`). Keep GameCube content as `.iso`/`.rvz`.
-* **FinalBurn Neo** *wants* the zip, and opens it itself. A Neo Geo romset is many chip dumps in one
+- **FinalBurn Neo** _wants_ the zip, and opens it itself. A Neo Geo romset is many chip dumps in one
   archive (`256-c1.c1`, `256-p1.p1`), so it is stored as `.zip` and must never be unpacked or
   repacked. This is why `SNK - Neo Geo/` diverges from the library's No-Intro naming: the filename is
   the short arcade romset id the core looks up (`mslug3.zip`), not a title.
@@ -619,18 +619,18 @@ flatpak run --command=ldd org.libretro.RetroArch <core>.so | grep 'not found'
 
 ### Drivers
 
-Type | Linux driver (flatpak)
---- | ---
-Video | glcore (per-core `vulkan`: Beetle PSX HW, Flycast, Mupen64Plus-Next)
-Audio | pipewire
-Microphone | pipewire
-Input | udev
-Controller | udev
-Menu | ozone
-Record | ffmpeg
-MIDI | alsa
-Camera | video4linux2
-Location | null
+| Type       | Linux driver (flatpak)                                               |
+| ---------- | -------------------------------------------------------------------- |
+| Video      | glcore (per-core `vulkan`: Beetle PSX HW, Flycast, Mupen64Plus-Next) |
+| Audio      | pipewire                                                             |
+| Microphone | pipewire                                                             |
+| Input      | udev                                                                 |
+| Controller | udev                                                                 |
+| Menu       | ozone                                                                |
+| Record     | ffmpeg                                                               |
+| MIDI       | alsa                                                                 |
+| Camera     | video4linux2                                                         |
+| Location   | null                                                                 |
 
 The input driver used to be `x`, which only works under an X11 video context and so breaks on a
 Wayland session. `udev` reads `/dev/input` directly and works under both, and it serves the keyboard,
@@ -652,11 +652,11 @@ forward. slang shaders work on `glcore` and `vulkan` alike, so nothing is lost b
 
 The three cores that do want Vulkan get it per-core, which `driver_switch_enable = "true"` permits:
 
-Core | Why vulkan
---- | ---
-Beetle PSX HW | Its OpenGL renderer leaves "all games" with "graphical glitches and rendering issues of varying severity" per the libretro docs; the Vulkan one is the stable path and is closer to the software renderer's accuracy.
-Flycast | Better frame pacing and much faster texture/framebuffer uploads.
-Mupen64Plus-Next | ParaLLEl-RDP is Vulkan-only (it needs `VK_EXT_external_memory_host`) and there will never be an OpenGL port.
+| Core             | Why vulkan                                                                                                                                                                                                            |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Beetle PSX HW    | Its OpenGL renderer leaves "all games" with "graphical glitches and rendering issues of varying severity" per the libretro docs; the Vulkan one is the stable path and is closer to the software renderer's accuracy. |
+| Flycast          | Better frame pacing and much faster texture/framebuffer uploads.                                                                                                                                                      |
+| Mupen64Plus-Next | ParaLLEl-RDP is Vulkan-only (it needs `VK_EXT_external_memory_host`) and there will never be an OpenGL port.                                                                                                          |
 
 #### Core options are a different file
 
@@ -669,15 +669,15 @@ cores:
 strings <cores_dir>/genesis_plus_gx_libretro.so | grep '^genesis_plus_gx_'
 ```
 
-RetroArch writes *every* option a core exposes into the `.opt` file, so it cannot be templated whole the way a
+RetroArch writes _every_ option a core exposes into the `.opt` file, so it cannot be templated whole the way a
 `.cfg` override can: enforce it key by key or the untouched options get discarded.
 
-Core | Option | Value | Why
---- | --- | --- | ---
-Genesis Plus GX | `genesis_plus_gx_ym2612` | `nuked (ym2612)` | The default MAME FM synthesis is fast and approximate; Nuked is cycle-accurate, and is why a Mega Drive sounds like the hardware rather than like an emulator.
-Genesis Plus GX | `genesis_plus_gx_ym2413_core` | `nuked` | Same, for the Master System's FM add-on, which is a separate chip and so a separate option.
-Mupen64Plus-Next | `mupen64plus-rdp-plugin` | `parallel` | Low-level emulation of the real RDP, where the default GLideN64 is a high-level reimplementation that guesses at what each game meant. This is what renders the framebuffer effects (Zelda's lens of truth, Mario's paintings) correctly rather than approximately.
-Mupen64Plus-Next | `mupen64plus-rsp-plugin` | `parallel` | The matching RSP.
+| Core             | Option                        | Value            | Why                                                                                                                                                                                                                                                                 |
+| ---------------- | ----------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Genesis Plus GX  | `genesis_plus_gx_ym2612`      | `nuked (ym2612)` | The default MAME FM synthesis is fast and approximate; Nuked is cycle-accurate, and is why a Mega Drive sounds like the hardware rather than like an emulator.                                                                                                      |
+| Genesis Plus GX  | `genesis_plus_gx_ym2413_core` | `nuked`          | Same, for the Master System's FM add-on, which is a separate chip and so a separate option.                                                                                                                                                                         |
+| Mupen64Plus-Next | `mupen64plus-rdp-plugin`      | `parallel`       | Low-level emulation of the real RDP, where the default GLideN64 is a high-level reimplementation that guesses at what each game meant. This is what renders the framebuffer effects (Zelda's lens of truth, Mario's paintings) correctly rather than approximately. |
+| Mupen64Plus-Next | `mupen64plus-rsp-plugin`      | `parallel`       | The matching RSP.                                                                                                                                                                                                                                                   |
 
 The core only requests a Vulkan context when its `rdp-plugin` option is `parallel`, so the core option and the
 `video_driver` override have to be set together or ParaLLEl-RDP silently does not engage.
@@ -729,7 +729,7 @@ alternative as well.
 **`input_*_btn` and `input_*_axis` are physical device indices, not RetroPad IDs.** This is the trap. The physical
 indices differ per controller model, so there is no value that is correct everywhere: on an Xbox Series X pad the
 right stick's Y axis is 4 and L3/R3 are 9/10, on an Xbox One BT the axis is 3, and on an 8BitDo Ultimate the
-buttons are 13/14. Guessing does not produce a near-miss, it produces a *different button*: the RetroPad IDs
+buttons are 13/14. Guessing does not produce a near-miss, it produces a _different button_: the RetroPad IDs
 (`2` for the stick, `14`/`15` for L3/R3) mean axis 2 on an Xbox pad, which is the **left trigger**, so pulling L2
 fast-forwards the game, and two buttons that do not exist.
 
@@ -755,7 +755,7 @@ input_hold_fast_forward = "l"
 No console here has clickable sticks, so L3/R3 are free on all of them except the PS2, whose games do use them.
 
 Do **not** reach for a Hotkey-Enable combo (Select+L and the like) to solve this: `input_enable_hotkey_btn` gates
-*every* hotkey, so binding it means holding Select to use the right stick too.
+_every_ hotkey, so binding it means holding Select to use the right stick too.
 
 #### Rewind buffer size
 
@@ -778,21 +778,21 @@ Whether a core can rewind at all is decided by the `savestate_features` field of
 grep savestate_features ~/.local/share/flatpak/app/org.libretro.RetroArch/current/active/files/share/libretro/info/<core>_libretro.info
 ```
 
-Console | Core | `savestate_features` | Savestate | Rewind
---- | --- | --- | --- | ---
-Atari - Jaguar | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/) | none (no savestates) | -- | Impossible
-Nintendo - GameCube (GCN) | [Dolphin](https://docs.libretro.com/library/dolphin/) | `basic` | -- | Refused by RetroArch
-Sony - PlayStation 2 (PS2) | [LRPS2](https://docs.libretro.com/library/lrps2/) | `basic` | -- | Refused by RetroArch
-The 3DO Company - 3DO | [Opera](https://docs.libretro.com/library/opera/) | `basic` | -- | Refused by RetroArch
-Nintendo - NES | [Mesen](https://docs.libretro.com/library/mesen/) | `deterministic` | 1KB | Works
-Sega - Mega Drive | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) | `deterministic` | 26KB | Works
-Nintendo - SNES | [Snes9x](https://docs.libretro.com/library/snes9x/) | `deterministic` | 102KB | Works
-Nintendo - Nintendo 64 (N64) | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/) | `serialized` | 986KB | Works
-Sony - PlayStation (PSX) | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/) | `deterministic` | 1.1MB | Works
-Sega - Saturn (SS) | [Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/) | `deterministic` | 1.4MB | Works
-Sega - Dreamcast (DC) | [Flycast](https://docs.libretro.com/library/flycast/) | `serialized` | 3.0MB | Works
-Sony - PlayStation Portable (PSP) | [PPSSPP](https://docs.libretro.com/library/ppsspp/) | `serialized` | 5.5MB | Works
-Nintendo - Nintendo DS (NDS) | [melonDS DS](https://docs.libretro.com/library/melonds_ds/) | `serialized` | | Works in NDS mode only: DSi mode has no savestates at all
+| Console                           | Core                                                                  | `savestate_features` | Savestate | Rewind                                                    |
+| --------------------------------- | --------------------------------------------------------------------- | -------------------- | --------- | --------------------------------------------------------- |
+| Atari - Jaguar                    | [Virtual Jaguar](https://docs.libretro.com/library/virtual_jaguar/)   | none (no savestates) | --        | Impossible                                                |
+| Nintendo - GameCube (GCN)         | [Dolphin](https://docs.libretro.com/library/dolphin/)                 | `basic`              | --        | Refused by RetroArch                                      |
+| Sony - PlayStation 2 (PS2)        | [LRPS2](https://docs.libretro.com/library/lrps2/)                     | `basic`              | --        | Refused by RetroArch                                      |
+| The 3DO Company - 3DO             | [Opera](https://docs.libretro.com/library/opera/)                     | `basic`              | --        | Refused by RetroArch                                      |
+| Nintendo - NES                    | [Mesen](https://docs.libretro.com/library/mesen/)                     | `deterministic`      | 1KB       | Works                                                     |
+| Sega - Mega Drive                 | [Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) | `deterministic`      | 26KB      | Works                                                     |
+| Nintendo - SNES                   | [Snes9x](https://docs.libretro.com/library/snes9x/)                   | `deterministic`      | 102KB     | Works                                                     |
+| Nintendo - Nintendo 64 (N64)      | [Mupen64Plus-Next](https://docs.libretro.com/library/mupen64plus/)    | `serialized`         | 986KB     | Works                                                     |
+| Sony - PlayStation (PSX)          | [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/)     | `deterministic`      | 1.1MB     | Works                                                     |
+| Sega - Saturn (SS)                | [Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/)     | `deterministic`      | 1.4MB     | Works                                                     |
+| Sega - Dreamcast (DC)             | [Flycast](https://docs.libretro.com/library/flycast/)                 | `serialized`         | 3.0MB     | Works                                                     |
+| Sony - PlayStation Portable (PSP) | [PPSSPP](https://docs.libretro.com/library/ppsspp/)                   | `serialized`         | 5.5MB     | Works                                                     |
+| Nintendo - Nintendo DS (NDS)      | [melonDS DS](https://docs.libretro.com/library/melonds_ds/)           | `serialized`         |           | Works in NDS mode only: DSi mode has no savestates at all |
 
 Earlier versions of this page said Flycast and PPSSPP crash at boot with rewind on, that Beetle Saturn is refused
 at load over threaded audio, and that Beetle PSX HW's states are too big to be worth it. **None of that held up
@@ -811,12 +811,12 @@ The override dir is the core's runtime `library_name`, not its `.info` name: Dol
 and `pcsx2` reports `LRPS2 (alpha)` (newer builds drop the `(alpha)`, so the dir follows the nightly). Files
 live at `config/<library_name>/<library_name>.cfg`.
 
-`library_name` | Axes → `nul` | L3/R3 → `nul` | `rewind_enable = "false"` | Why
---- | --- | --- | --- | ---
-`Beetle PSX HW` | yes | | | dual-analog; rewind stays on (L3/R3 + keyboard)
-`dolphin-emu` | yes | | yes | dual-analog; `basic` savestates
-`LRPS2 (alpha)` | yes | yes | yes | dual-analog; PS2 games use stick clicks; `basic`
-`Virtual Jaguar` | | | yes | no savestates
+| `library_name`   | Axes → `nul` | L3/R3 → `nul` | `rewind_enable = "false"` | Why                                              |
+| ---------------- | ------------ | ------------- | ------------------------- | ------------------------------------------------ |
+| `Beetle PSX HW`  | yes          |               |                           | dual-analog; rewind stays on (L3/R3 + keyboard)  |
+| `dolphin-emu`    | yes          |               | yes                       | dual-analog; `basic` savestates                  |
+| `LRPS2 (alpha)`  | yes          | yes           | yes                       | dual-analog; PS2 games use stick clicks; `basic` |
+| `Virtual Jaguar` |              |               | yes                       | no savestates                                    |
 
 Flycast, PPSSPP, and Beetle Saturn take neither override: single-stick and rewind-capable (Flycast's only
 override is the `vulkan` driver, in [Video drivers](#video-drivers)).
@@ -834,11 +834,11 @@ rewind_enable = "false"
 
 ### Input latency: preemptive frames
 
-* [Run-Ahead and Preemptive Frames](https://docs.libretro.com/guides/runahead/)
+- [Run-Ahead and Preemptive Frames](https://docs.libretro.com/guides/runahead/)
 
 Emulators reproduce the 1-3 frames of lag the original hardware had, then add their own. Preemptive frames
 runs the core ahead of the display and shows the result the moment the input is known, hiding it. It is the
-cheaper half of a pair: run-ahead re-runs *every* frame, preemptive frames only when the controller state
+cheaper half of a pair: run-ahead re-runs _every_ frame, preemptive frames only when the controller state
 changes, for the same win. They are mutually exclusive.
 
 ```ini
@@ -862,10 +862,10 @@ picture jitters (per-game). Enable on the cheap deterministic cores (Stella, Gam
 Beetle PCE, Genesis Plus GX, PicoDrive). Everything else is `serialized` or `basic` and cannot take it at all
 (ProSystem and Beetle Lynx included). Two cores clear the `deterministic` bar but are still left off:
 
-Core | Why not
---- | ---
-[Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/) | The most expensive core in the set: interprets both SH-2s with no recompiler. An extra emulated frame is not affordable.
-[Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/) | The only `deterministic` core here that is also hardware-rendered, the case the run-ahead docs warn against.
+| Core                                                              | Why not                                                                                                                  |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| [Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/) | The most expensive core in the set: interprets both SH-2s with no recompiler. An extra emulated frame is not affordable. |
+| [Beetle PSX HW](https://docs.libretro.com/library/beetle_psx_hw/) | The only `deterministic` core here that is also hardware-rendered, the case the run-ahead docs warn against.             |
 
 ### Latency: swapchain images
 
@@ -904,15 +904,15 @@ video_black_frame_insertion = "0"   # and BFI off; BFI is the fixed-refresh alte
 
 Other pinned globals (all off/absent by default):
 
-Key | Value | Why
---- | --- | ---
-`check_firmware_before_loading` | `true` | Refuse to launch a core whose required BIOS is missing, rather than boot a black screen or corrupt state.
-`video_threaded` | `false` | A no-op for hardware-rendered cores; on software ones it buys speed by breaking frame pacing and audio sync.
-`notification_show_autoconfig_fails` | `false` | A keyboard trips a "not configured in port N" toast every launch (no joypad profile) yet works anyway, so it is noise.
+| Key                                  | Value   | Why                                                                                                                    |
+| ------------------------------------ | ------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `check_firmware_before_loading`      | `true`  | Refuse to launch a core whose required BIOS is missing, rather than boot a black screen or corrupt state.              |
+| `video_threaded`                     | `false` | A no-op for hardware-rendered cores; on software ones it buys speed by breaking frame pacing and audio sync.           |
+| `notification_show_autoconfig_fails` | `false` | A keyboard trips a "not configured in port N" toast every launch (no joypad profile) yet works anyway, so it is noise. |
 
 ### Shaders
 
-* [RGC Shaders](https://github.com/retrogamecorps/RGC-Overlay-Pack/tree/main/RGC%20shaders)
+- [RGC Shaders](https://github.com/retrogamecorps/RGC-Overlay-Pack/tree/main/RGC%20shaders)
 
 Custom shaders must be added to the globally configured directory (see [this issue](https://github.com/flathub/org.libretro.RetroArch/issues/184)), which is
 `~/.local/share/flatpak/app/org.libretro.RetroArch/current/active/files/share/libretro/shaders/` when
@@ -921,11 +921,11 @@ Custom shaders must be added to the globally configured directory (see [this iss
 Which type of shaders you can load is determined by the video driver used, and a preset in the wrong
 format does not load at all:
 
-Video driver | Shader type
---- | ---
-gl (GL 2.x / GLES) | glsl (*.glsl, *.glslp)
-glcore | slang (*.slang, *.slangp)
-vulkan | slang (*.slang, *.slangp)
+| Video driver       | Shader type               |
+| ------------------ | ------------------------- |
+| gl (GL 2.x / GLES) | glsl (*.glsl, *.glslp)    |
+| glcore             | slang (*.slang, *.slangp) |
+| vulkan             | slang (*.slang, *.slangp) |
 
 Recommended shader: sharp-shimmerless from [Retro Game Corps' pack](https://github.com/retrogamecorps/RGC-Overlay-Pack/tree/main/RGC%20shaders)
 
@@ -940,12 +940,12 @@ So vulkan is the only slang-capable driver there, and it is the global.
 Over plain `crt-geom`, which keeps the same curvature, tilt, corners, overscan and gaussian scanline beam,
 Deluxe adds four things and costs five passes instead of one:
 
-Adds | Parameters | What it buys
---- | --- | ---
-Real mask textures | `mask_type` (1-20), `aperture_strength`, `aperture_brightboost` | Aperture grille, slot mask and delta triad as actual textures. `crt-geom`'s `DOTMASK` is a procedural 2-phase RGB toggle with no brightness compensation, so raising it only darkens the picture.
-Phosphor persistence | `phosphor_power`, `phosphor_amplitude` | Frame-to-frame afterglow. This is what makes 30fps dither-blending read correctly: Genesis transparency, PSX dithering.
-Halation | `halation`, `width` | Light bleeding through the glass into neighbouring phosphors. `crt-geom` has none.
-Raster bloom | `rasterbloom` | The raster swells as the image brightens, like a real beam.
+| Adds                 | Parameters                                                      | What it buys                                                                                                                                                                                      |
+| -------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Real mask textures   | `mask_type` (1-20), `aperture_strength`, `aperture_brightboost` | Aperture grille, slot mask and delta triad as actual textures. `crt-geom`'s `DOTMASK` is a procedural 2-phase RGB toggle with no brightness compensation, so raising it only darkens the picture. |
+| Phosphor persistence | `phosphor_power`, `phosphor_amplitude`                          | Frame-to-frame afterglow. This is what makes 30fps dither-blending read correctly: Genesis transparency, PSX dithering.                                                                           |
+| Halation             | `halation`, `width`                                             | Light bleeding through the glass into neighbouring phosphors. `crt-geom` has none.                                                                                                                |
+| Raster bloom         | `rasterbloom`                                                   | The raster swells as the image brightens, like a real beam.                                                                                                                                       |
 
 Two cores stay on `gl` and therefore get no shader. **Mupen64Plus-Next**, because GLideN64 is an OpenGL
 renderer that fails to load content at all under the vulkan driver, and ParaLLEl-RDP (the Vulkan path)
@@ -967,7 +967,7 @@ n.b. Thumbnail filenames cannot contain ampersand "&" characters. If the ROM nam
 
 ### Video drivers
 
-* [Changing behavior of “gl” and “glcore” video drivers](https://www.libretro.com/index.php/changing-behavior-of-gl-and-glcore-video-drivers/)
+- [Changing behavior of “gl” and “glcore” video drivers](https://www.libretro.com/index.php/changing-behavior-of-gl-and-glcore-video-drivers/)
 
 On the desktop the global driver is `glcore` and three cores are overridden to `vulkan`. See
 [Why the global video driver stays glcore](#why-the-global-video-driver-stays-glcore) for why it is not the other
@@ -982,13 +982,13 @@ way around. The Flip 2 inverts this (global `vulkan`, two cores pinned back to `
 1. Save the configuration, and restart RetroArch
 1. Create a [Core Override](https://docs.libretro.com/guides/overrides/) file for each of the following cores:
 
-Console | Core | Video driver on Linux | Video driver on Xbox Series
---- | --- | --- | ---
-Nintendo - Nintendo 64 | Mupen64Plus-Next | vulkan (required by ParaLLEl-RDP) | gl
-Nintendo - GameCube | Dolphin | -- (global glcore) | d3d11
-Sega - Dreamcast | Flycast | vulkan | d3d11
-Sony - PlayStation (PSX) | Beetle PSX | -- | d3d12
-Sony - PlayStation (PSX) | Beetle PSX HW | vulkan | --
+| Console                  | Core             | Video driver on Linux             | Video driver on Xbox Series |
+| ------------------------ | ---------------- | --------------------------------- | --------------------------- |
+| Nintendo - Nintendo 64   | Mupen64Plus-Next | vulkan (required by ParaLLEl-RDP) | gl                          |
+| Nintendo - GameCube      | Dolphin          | -- (global glcore)                | d3d11                       |
+| Sega - Dreamcast         | Flycast          | vulkan                            | d3d11                       |
+| Sony - PlayStation (PSX) | Beetle PSX       | --                                | d3d12                       |
+| Sony - PlayStation (PSX) | Beetle PSX HW    | vulkan                            | --                          |
 
 ```ini
 # Set the default video driver to "glcore":
@@ -2036,7 +2036,7 @@ X-Men - Children of the Atom
 
 ### SNK - Neo Geo - April 26, 1990
 
-* Arcade MVS romsets (`.zip`); run on the fbneo core, which opens the zip itself. The `neogeo.zip` BIOS rides in the BIOS set.
+- Arcade MVS romsets (`.zip`); run on the fbneo core, which opens the zip itself. The `neogeo.zip` BIOS rides in the BIOS set.
 
 ```text
 Bang Bead
@@ -2075,7 +2075,7 @@ Zupapa!
 
 ### SNK - Neo Geo CD - September 9, 1994
 
-* Redump `Japanese Romaji ~ English` dual titles; run on the NeoCD core (`.chd`). The 1999+ Neo Geo library never came to CD and needs the arcade fbneo core instead.
+- Redump `Japanese Romaji ~ English` dual titles; run on the NeoCD core (`.chd`). The 1999+ Neo Geo library never came to CD and needs the arcade fbneo core instead.
 
 ```text
 2020 Super Baseball
@@ -2394,57 +2394,57 @@ Wing Commander III - Heart of the Tiger
 
 ### Engine (re-)implementations
 
-* [devilutionX](https://github.com/diasurgical/devilutionX) - Diablo 1
-* [eduke32](https://www.eduke32.com/) - Duke Nukem
-* [openblack](https://github.com/openblack/openblack) - Black & White
-* [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2/) - Dark Forces II: Jedi Knight
-* [OpenMW](https://openmw.org/) - The Elder Scrolls III: Morrowind
-* [OpenRA](https://github.com/OpenRA/OpenRA) - Command & Conquer: Red Alert
-* [OpenTTD](https://www.openttd.org/) - Transport Tycoon Deluxe
-* [VCMI](https://vcmi.eu/) - Heroes of Might and Magic III
+- [devilutionX](https://github.com/diasurgical/devilutionX) - Diablo 1
+- [eduke32](https://www.eduke32.com/) - Duke Nukem
+- [openblack](https://github.com/openblack/openblack) - Black & White
+- [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2/) - Dark Forces II: Jedi Knight
+- [OpenMW](https://openmw.org/) - The Elder Scrolls III: Morrowind
+- [OpenRA](https://github.com/OpenRA/OpenRA) - Command & Conquer: Red Alert
+- [OpenTTD](https://www.openttd.org/) - Transport Tycoon Deluxe
+- [VCMI](https://vcmi.eu/) - Heroes of Might and Magic III
 
 ### Port for Linux-based handhelds
 
 [PortMaster](https://portmaster.games/games.html) for Anbernic and Powkiddy devices
 
-* [2048](https://portmaster.games/detail.html?name=2048)
-* [Aleph-One Marathon 1](https://portmaster.games/detail.html?name=alephone-marathon)
-* [Cave Story (Evo)](https://portmaster.games/detail.html?name=cave.story-evo)
-* [Celeste Classic](https://portmaster.games/detail.html?name=cceleste)
-* [Chasm](https://portmaster.games/detail.html?name=chasm)*
-* [Descent III](https://portmaster.games/detail.html?name=descent3)*
-* [Downwell](https://portmaster.games/detail.html?name=downwell)*
-* [Duke Nukem 3D](https://portmaster.games/detail.html?name=duke.nukem.3d)*
-* [Echo Chamber](https://portmaster.games/detail.html?name=echo_chamber) - Doesn't work on muOS: Runs, but controls (other than "select") don't work
-* [Fallout 1](https://portmaster.games/detail.html?name=fallout1)*
-* [Fallout 2](https://portmaster.games/detail.html?name=fallout2)*
-* [Gravity Circuit](https://portmaster.games/detail.html?name=gravitycircuit)*
-* [Half-Life](https://portmaster.games/detail.html?name=half-life)*
-* [Maldita Castilla](https://portmaster.games/detail.html?name=maldita.castilla)
-* [Minetest](https://portmaster.games/detail.html?name=minetest) (aka Luanti) - Requires more than 1GB of RAM for single player
-* [OpenRCT2](https://portmaster.games/detail.html?name=openrct2)*
-* [Pokemon Reborn](https://portmaster.games/detail.html?name=reborn)*
-* [Quake 1](https://portmaster.games/detail.html?name=quake)*
-* [Quake 2](https://portmaster.games/detail.html?name=quake.2)*
-* [Quake 3](https://portmaster.games/detail.html?name=quake3)*
-* [RAWGL](https://portmaster.games/detail.html?name=rawgl)
-* [Shovel Knight Treasure Trove](https://portmaster.games/detail.html?name=shovel.knight)*
-* [Sonic Mania](https://portmaster.games/detail.html?name=sonic.mania)*
-* [Sonic Robo Blast 2 (SRB2)](https://portmaster.games/detail.html?name=srb2)
-* [Space Cadet Pinball](https://portmaster.games/detail.html?name=space.cadet.pinball)*
-* [Spelunky](https://portmaster.games/detail.html?name=spelunky)
-* [Stardew Valley](https://portmaster.games/detail.html?name=stardewvalley)*
-* [Star Wars Jedi Knight II - Jedi Outcast](https://portmaster.games/detail.html?name=jedioutcast)
-* [TMNT: Shredder's Revenge](https://portmaster.games/detail.html?name=tmntsr)*
-* [Timespinner](https://portmaster.games/detail.html?name=timespinner)*
-* [Ur-Quan Masters (UQM)](https://portmaster.games/detail.html?name=uqm)
-* [VCMI - Heroes of Might and Magic III](https://portmaster.games/detail.html?name=vcmi)*
+- [2048](https://portmaster.games/detail.html?name=2048)
+- [Aleph-One Marathon 1](https://portmaster.games/detail.html?name=alephone-marathon)
+- [Cave Story (Evo)](https://portmaster.games/detail.html?name=cave.story-evo)
+- [Celeste Classic](https://portmaster.games/detail.html?name=cceleste)
+- [Chasm](https://portmaster.games/detail.html?name=chasm)*
+- [Descent III](https://portmaster.games/detail.html?name=descent3)*
+- [Downwell](https://portmaster.games/detail.html?name=downwell)*
+- [Duke Nukem 3D](https://portmaster.games/detail.html?name=duke.nukem.3d)*
+- [Echo Chamber](https://portmaster.games/detail.html?name=echo_chamber) - Doesn't work on muOS: Runs, but controls (other than "select") don't work
+- [Fallout 1](https://portmaster.games/detail.html?name=fallout1)*
+- [Fallout 2](https://portmaster.games/detail.html?name=fallout2)*
+- [Gravity Circuit](https://portmaster.games/detail.html?name=gravitycircuit)*
+- [Half-Life](https://portmaster.games/detail.html?name=half-life)*
+- [Maldita Castilla](https://portmaster.games/detail.html?name=maldita.castilla)
+- [Minetest](https://portmaster.games/detail.html?name=minetest) (aka Luanti) - Requires more than 1GB of RAM for single player
+- [OpenRCT2](https://portmaster.games/detail.html?name=openrct2)*
+- [Pokemon Reborn](https://portmaster.games/detail.html?name=reborn)*
+- [Quake 1](https://portmaster.games/detail.html?name=quake)*
+- [Quake 2](https://portmaster.games/detail.html?name=quake.2)*
+- [Quake 3](https://portmaster.games/detail.html?name=quake3)*
+- [RAWGL](https://portmaster.games/detail.html?name=rawgl)
+- [Shovel Knight Treasure Trove](https://portmaster.games/detail.html?name=shovel.knight)*
+- [Sonic Mania](https://portmaster.games/detail.html?name=sonic.mania)*
+- [Sonic Robo Blast 2 (SRB2)](https://portmaster.games/detail.html?name=srb2)
+- [Space Cadet Pinball](https://portmaster.games/detail.html?name=space.cadet.pinball)*
+- [Spelunky](https://portmaster.games/detail.html?name=spelunky)
+- [Stardew Valley](https://portmaster.games/detail.html?name=stardewvalley)*
+- [Star Wars Jedi Knight II - Jedi Outcast](https://portmaster.games/detail.html?name=jedioutcast)
+- [TMNT: Shredder's Revenge](https://portmaster.games/detail.html?name=tmntsr)*
+- [Timespinner](https://portmaster.games/detail.html?name=timespinner)*
+- [Ur-Quan Masters (UQM)](https://portmaster.games/detail.html?name=uqm)
+- [VCMI - Heroes of Might and Magic III](https://portmaster.games/detail.html?name=vcmi)*
 
 (`*` indicates that the port requires additional files to be installed)
 
 #### Running steam console in Flatpak (used to download some PortMaster port files)
 
-* [StackExchange](https://gaming.stackexchange.com/a/402182)
+- [StackExchange](https://gaming.stackexchange.com/a/402182)
 
 ```bash
 flatpak run com.valvesoftware.Steam "steam://open/console"

@@ -22,11 +22,11 @@ n.b. Ending a statement with `\G` prints one column per line, which is easier to
 
 ## Show table constraints
 
-* [StackOverflow](https://stackoverflow.com/a/12095312)
+- [StackOverflow](https://stackoverflow.com/a/12095312)
 
 Show indexes and constraints:
 
-```SHOW CREATE TABLE $table_name;```
+`SHOW CREATE TABLE $table_name;`
 
 Show constraints only:
 

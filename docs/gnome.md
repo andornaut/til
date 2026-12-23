@@ -1,12 +1,12 @@
 # Gnome
 
-* [./Systemd](./systemd.md)
-* [./Ubuntu](./ubuntu.md)
-* [./Xorg](./xorg.md)
+- [./Systemd](./systemd.md)
+- [./Ubuntu](./ubuntu.md)
+- [./Xorg](./xorg.md)
 
 ## gnome-screensaver settings
 
-* [StackOverflow](https://superuser.com/questions/727120/make-gnome-screen-lock-after-1-hour-not-15-minutes)
+- [StackOverflow](https://superuser.com/questions/727120/make-gnome-screen-lock-after-1-hour-not-15-minutes)
 
 ```bash
 gnome-screensaver-command
@@ -18,7 +18,7 @@ gsettings set org.gnome.desktop.screensaver lock-delay 4000
 
 ### Screensaver lockscreen background
 
-* [AskUbuntu](https://askubuntu.com/a/1149151)
+- [AskUbuntu](https://askubuntu.com/a/1149151)
 
 ```bash
 $ sudo cp ibm-darker-wider.png /usr/share/backgrounds/
@@ -41,9 +41,9 @@ $ gnome-screensaver &
 
 ## GTK
 
-* [Arch Wiki](https://wiki.archlinux.org/title/GTK)
-* [Hardcode Tray](https://github.com/bilelmoussaoui/Hardcode-Tray)
-* [Numix Icon Theme](https://github.com/numixproject/numix-icon-theme)
+- [Arch Wiki](https://wiki.archlinux.org/title/GTK)
+- [Hardcode Tray](https://github.com/bilelmoussaoui/Hardcode-Tray)
+- [Numix Icon Theme](https://github.com/numixproject/numix-icon-theme)
 
 Applications: `gnome-tweaks`, `gtk-theme-switch2` (GTK2), or `lxappearance`
 
@@ -81,13 +81,13 @@ gsettings set org.gnome.desktop.interface font-name 'DejaVu Sans Book 11'
 
 ## OSD
 
-* [notifyosdconfig](https://github.com/amandeepg/notifyosdconfig)
-* [notify-osd ppa](https://launchpad.net/~leolik/+archive/ubuntu/leolik)
-* [Howto](http://www.webupd8.org/2016/05/customize-notifyosd-notification.html)
+- [notifyosdconfig](https://github.com/amandeepg/notifyosdconfig)
+- [notify-osd ppa](https://launchpad.net/~leolik/+archive/ubuntu/leolik)
+- [Howto](http://www.webupd8.org/2016/05/customize-notifyosd-notification.html)
 
 ## Printing
 
-* [CUPS - localhost:631](http://localhost:631)
+- [CUPS - localhost:631](http://localhost:631)
 
 ```bash
 # Gnome printer settings GUI

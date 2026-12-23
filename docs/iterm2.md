@@ -6,12 +6,12 @@
 
 1. Preferences -> General -> Selection
 1. Enable (check) the following:
-   * Copy to pasteboard on selection
-   * Applications in terminal may access clipboard
+   - Copy to pasteboard on selection
+   - Applications in terminal may access clipboard
 
 ## Unlimited scrollback buffer
 
-* [StackOverflow](https://stackoverflow.com/a/27616555)
+- [StackOverflow](https://stackoverflow.com/a/27616555)
 
 1. File -> Preferences -> Profiles -> Terminal
 1. Check "Unlimited scrollback"
@@ -29,4 +29,4 @@
 Prompt to close iterm2 if a process is running:
 
 1. iterm.app > Preferences > Profile > Session
-1. In the "Prompt before closing?" option, select:  **If there are jobs besides**
+1. In the "Prompt before closing?" option, select: **If there are jobs besides**

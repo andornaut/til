@@ -2,7 +2,7 @@
 
 ## kubectl
 
-* [Cheat sheet](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
+- [Cheat sheet](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
 
 ```bash
 # Contexts (clusters)
@@ -31,8 +31,8 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 
 ## Minikube
 
-* [Minikube docs](https://minikube.sigs.k8s.io/docs/)
-* [Ansible tasks](https://github.com/andornaut/ansible-ctrl/blob/main/roles/docker/tasks/kubernetes.yml)
+- [Minikube docs](https://minikube.sigs.k8s.io/docs/)
+- [Ansible tasks](https://github.com/andornaut/ansible-ctrl/blob/main/roles/docker/tasks/kubernetes.yml)
 
 ```bash
 minikube start

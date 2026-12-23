@@ -1,72 +1,72 @@
 # Ubuntu
 
-* [./Gnome](./gnome.md)
-* [./Networking](./networking.md) - Netplan, NetworkManager, DNS, wifi
-* [./Systemd](./systemd.md)
-* [./Xorg](./xorg.md)
+- [./Gnome](./gnome.md)
+- [./Networking](./networking.md) - Netplan, NetworkManager, DNS, wifi
+- [./Systemd](./systemd.md)
+- [./Xorg](./xorg.md)
 
 ## Applications
 
-Application|Description
----|---
-[aseprite](https://www.aseprite.org/)|Pixel art tool
-[blueman](https://wiki.archlinux.org/title/Blueman)|Bluetooth manager
-[evince](https://en.wikipedia.org/wiki/Evince)|Document viewer
-[flameshot](https://github.com/flameshot-org/flameshot/)|Screenshot capture
-[gnome-disks](https://gitlab.gnome.org/GNOME/gnome-disk-utility)|Tool to manage storage devices
-[heroic](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)|[Epic Games Store](https://www.epicgames.com) launcher
-[itch](https://itch.io/app)|[itch.io](https://itch.io) game launcher
-[LACT](https://github.com/ilya-zlobintsev/LACT)|Linux GPU Configuration Tool
-[lutris](https://lutris.net/)|Wine, Steam, etc game launcher
-[Mission Center](https://missioncenter.io/)|Monitor your CPU, Memory, Disk, Network and GPU usage
-[netplan](https://netplan.readthedocs.io/en/stable/)|Network configuration
-[obs](https://obsproject.com/)|Tool to record video and perform live streaming
-[pcmanfm](https://sourceforge.net/projects/pcmanfm/)|File manager
-[piper](https://github.com/libratbag/piper)|Configure mouse DPI
-[resources](https://github.com/nokyan/resources)|Monitor your system resources and processes
-[retroarch](https://www.retroarch.com/)|ROM game and emulator launcher
-[seahorse](https://wiki.gnome.org/Apps/Seahorse)|Tool to manage the Gnome keyring
-[solaar](https://pwr-solaar.github.io/Solaar/)|Manage Logitech unifying receivers and devices
-[trash-cli](https://github.com/andreafrancia/trash-cli)|Command line interface to the freedesktop.org trashcan.
-[uhubctl](https://github.com/mvp/uhubctl)|USB hub per-port power control
-[usb-creator-gtk](https://launchpad.net/ubuntu/+source/usb-creator)|Tool to write ISO files to USB storage devices
+| Application                                                            | Description                                             |
+| ---------------------------------------------------------------------- | ------------------------------------------------------- |
+| [aseprite](https://www.aseprite.org/)                                  | Pixel art tool                                          |
+| [blueman](https://wiki.archlinux.org/title/Blueman)                    | Bluetooth manager                                       |
+| [evince](https://en.wikipedia.org/wiki/Evince)                         | Document viewer                                         |
+| [flameshot](https://github.com/flameshot-org/flameshot/)               | Screenshot capture                                      |
+| [gnome-disks](https://gitlab.gnome.org/GNOME/gnome-disk-utility)       | Tool to manage storage devices                          |
+| [heroic](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | [Epic Games Store](https://www.epicgames.com) launcher  |
+| [itch](https://itch.io/app)                                            | [itch.io](https://itch.io) game launcher                |
+| [LACT](https://github.com/ilya-zlobintsev/LACT)                        | Linux GPU Configuration Tool                            |
+| [lutris](https://lutris.net/)                                          | Wine, Steam, etc game launcher                          |
+| [Mission Center](https://missioncenter.io/)                            | Monitor your CPU, Memory, Disk, Network and GPU usage   |
+| [netplan](https://netplan.readthedocs.io/en/stable/)                   | Network configuration                                   |
+| [obs](https://obsproject.com/)                                         | Tool to record video and perform live streaming         |
+| [pcmanfm](https://sourceforge.net/projects/pcmanfm/)                   | File manager                                            |
+| [piper](https://github.com/libratbag/piper)                            | Configure mouse DPI                                     |
+| [resources](https://github.com/nokyan/resources)                       | Monitor your system resources and processes             |
+| [retroarch](https://www.retroarch.com/)                                | ROM game and emulator launcher                          |
+| [seahorse](https://wiki.gnome.org/Apps/Seahorse)                       | Tool to manage the Gnome keyring                        |
+| [solaar](https://pwr-solaar.github.io/Solaar/)                         | Manage Logitech unifying receivers and devices          |
+| [trash-cli](https://github.com/andreafrancia/trash-cli)                | Command line interface to the freedesktop.org trashcan. |
+| [uhubctl](https://github.com/mvp/uhubctl)                              | USB hub per-port power control                          |
+| [usb-creator-gtk](https://launchpad.net/ubuntu/+source/usb-creator)    | Tool to write ISO files to USB storage devices          |
 
 ### Desktop environment
 
-Application|Description
----|---
-[Betterlockscreen](https://github.com/betterlockscreen/betterlockscreen)|Lockscreen for X11
-[BSPWM](https://github.com/baskerville/bspwm)|Tiling window manager for X11 ([ansible-role-bspwm](https://github.com/andornaut/ansible-role-bspwm/))
-[clipboard](https://github.com/Slackadays/Clipboard)|TUI clipboard manager
-[ElKowars wacky widgets (EWW)](https://github.com/elkowar/eww/)|Bar for X11 and Wayland
-[Hyprland](https://hypr.land/)|A dynamic tiling Wayland compositor
-[Ly](https://github.com/fairyglade/ly)|Display manager
-[River WM](https://github.com/riverwm/river)|Dynamic tiling Wayland compositor
-[Rofi](https://github.com/davatorium/rofi)|Window switcher, application launcher and dmenu replacement
-[Stalonetray](https://github.com/d3adb5/stalonetray)|System tray for X11
-[Sway WM](https://swaywm.org/)|i3-compatible Wayland compositor
-[Waybar](https://github.com/Alexays/Waybar)|Bar for Wayland
+| Application                                                              | Description                                                                                            |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| [Betterlockscreen](https://github.com/betterlockscreen/betterlockscreen) | Lockscreen for X11                                                                                     |
+| [BSPWM](https://github.com/baskerville/bspwm)                            | Tiling window manager for X11 ([ansible-role-bspwm](https://github.com/andornaut/ansible-role-bspwm/)) |
+| [clipboard](https://github.com/Slackadays/Clipboard)                     | TUI clipboard manager                                                                                  |
+| [ElKowars wacky widgets (EWW)](https://github.com/elkowar/eww/)          | Bar for X11 and Wayland                                                                                |
+| [Hyprland](https://hypr.land/)                                           | A dynamic tiling Wayland compositor                                                                    |
+| [Ly](https://github.com/fairyglade/ly)                                   | Display manager                                                                                        |
+| [River WM](https://github.com/riverwm/river)                             | Dynamic tiling Wayland compositor                                                                      |
+| [Rofi](https://github.com/davatorium/rofi)                               | Window switcher, application launcher and dmenu replacement                                            |
+| [Stalonetray](https://github.com/d3adb5/stalonetray)                     | System tray for X11                                                                                    |
+| [Sway WM](https://swaywm.org/)                                           | i3-compatible Wayland compositor                                                                       |
+| [Waybar](https://github.com/Alexays/Waybar)                              | Bar for Wayland                                                                                        |
 
 ### Monitoring and statistics commands
 
-* [GPU monitoring tools](https://www.cyberciti.biz/open-source/command-line-hacks/linux-gpu-monitoring-and-diagnostic-commands/)
+- [GPU monitoring tools](https://www.cyberciti.biz/open-source/command-line-hacks/linux-gpu-monitoring-and-diagnostic-commands/)
 
-Command | Description
---- | ---
-atop | AT Computing's System & Process Monitor
-htop | ncurses-based process viewer for Linux
-iftop | A real-time console-based network bandwidth monitoring tool
-intel_gpu_top, nvtop, radeontop | Monitor graphics devices
-iostat | CPU and input/output statistics for devices and partitions
-lsof | Lists on its standard output file information about files opened by processes
-mtr | Combines  the functionality of the traceroute and ping programs in a single network diagnostic tool
-ncdu | TUI disk usage analyzer
-nethogs | Net top tool grouping bandwidth per process
-netstat | Print network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
-pidstat | Monitor individual tasks currently being managed by the Linux kernel
-powertop | Power consumption and power management diagnosis tool
-sensors | Print temperature sensors information
-vmstat | Report virtual memory statistics
+| Command                         | Description                                                                                                        |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| atop                            | AT Computing's System & Process Monitor                                                                            |
+| htop                            | ncurses-based process viewer for Linux                                                                             |
+| iftop                           | A real-time console-based network bandwidth monitoring tool                                                        |
+| intel_gpu_top, nvtop, radeontop | Monitor graphics devices                                                                                           |
+| iostat                          | CPU and input/output statistics for devices and partitions                                                         |
+| lsof                            | Lists on its standard output file information about files opened by processes                                      |
+| mtr                             | Combines the functionality of the traceroute and ping programs in a single network diagnostic tool                 |
+| ncdu                            | TUI disk usage analyzer                                                                                            |
+| nethogs                         | Net top tool grouping bandwidth per process                                                                        |
+| netstat                         | Print network connections, routing tables, interface statistics, masquerade connections, and multicast memberships |
+| pidstat                         | Monitor individual tasks currently being managed by the Linux kernel                                               |
+| powertop                        | Power consumption and power management diagnosis tool                                                              |
+| sensors                         | Print temperature sensors information                                                                              |
+| vmstat                          | Report virtual memory statistics                                                                                   |
 
 ```bash
 # Monitor a process' utilization
@@ -113,25 +113,25 @@ apt-file search ${pattern}
 
 ### Default applications
 
-* [StackOverflow](https://unix.stackexchange.com/a/59088)
-* [XDG MIME Applications](https://wiki.archlinux.org/title/XDG_MIME_Applications)
+- [StackOverflow](https://unix.stackexchange.com/a/59088)
+- [XDG MIME Applications](https://wiki.archlinux.org/title/XDG_MIME_Applications)
 
 Default application associations can be configured in:
 
-Path | Usage
---- | ---
-`~/.config/mimeapps.list` | user overrides
-`/etc/xdg/mimeapps.list` | system-wide overrides
-`/usr/local/share/applications/mimeapps.list`, `/usr/share/applications/defaults.list`, `/usr/share/applications/mimeapps.list` | distribution-provided defaults
+| Path                                                                                                                            | Usage                          |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| `~/.config/mimeapps.list`                                                                                                       | user overrides                 |
+| `/etc/xdg/mimeapps.list`                                                                                                        | system-wide overrides          |
+| `/usr/local/share/applications/mimeapps.list`, `/usr/share/applications/defaults.list`, `/usr/share/applications/mimeapps.list` | distribution-provided defaults |
 
 Desktop applications and their `.desktop` files are located in:
 
-Path | Usage
---- | ---
-`~/.local/share/applications/` | user applications
-`/usr/share/applications/` | system-wide applications
-`~/.local/share/flatpak/exports/share/applications/` | Flatpak --user applications
-`/var/lib/flatpak/exports/share/applications/` | Flatpak --system applications
+| Path                                                 | Usage                         |
+| ---------------------------------------------------- | ----------------------------- |
+| `~/.local/share/applications/`                       | user applications             |
+| `/usr/share/applications/`                           | system-wide applications      |
+| `~/.local/share/flatpak/exports/share/applications/` | Flatpak --user applications   |
+| `/var/lib/flatpak/exports/share/applications/`       | Flatpak --system applications |
 
 ```bash
 # Use a TUI program to set default association
@@ -165,7 +165,7 @@ vim ~/.config/mimeapps.list
 
 ### Post-install cleanup / Uninstall packages
 
-* [Ask Ubuntu](https://askubuntu.com/a/984800)
+- [Ask Ubuntu](https://askubuntu.com/a/984800)
 
 ```bash
 sudo apt purge evolution* language-selector-gnome whoopsie*
@@ -185,7 +185,7 @@ sudo apt remove --purge tracker-miner-fs
 
 ### Flatpak
 
-* [Flatpak.org](https://flatpak.org/)
+- [Flatpak.org](https://flatpak.org/)
 
 ```bash
 # Exec into the container
@@ -207,7 +207,7 @@ sudo debconf-get-selections|grep -i ${packageName}
 
 ## How-tos
 
-* [How to create a swapfile](https://linuxize.com/post/create-a-linux-swap-file/)
+- [How to create a swapfile](https://linuxize.com/post/create-a-linux-swap-file/)
 
 ### Reclaim disk space
 
@@ -244,7 +244,7 @@ sudo do-release-upgrade
 
 ### Disable release upgrade notifications
 
-* [Ask Ubuntu](https://askubuntu.com/questions/843778/how-to-disable-release-upgrade-notification-emails)
+- [Ask Ubuntu](https://askubuntu.com/questions/843778/how-to-disable-release-upgrade-notification-emails)
 
 ```bash
 sudo sed -i 's/^\(Prompt\s*=\s*\)\w\+/\1never/g' /etc/update-manager/release-upgrades
@@ -316,7 +316,7 @@ Mount a subdirectory of a share as a non-root user
 
 ### Preserve $PATH when using sudo
 
-* [StackOverflow](https://unix.stackexchange.com/a/83194)
+- [StackOverflow](https://unix.stackexchange.com/a/83194)
 
 ```bash
 sudo env "PATH=$PATH" command
@@ -324,7 +324,7 @@ sudo env "PATH=$PATH" command
 
 ### Increase inotify watches
 
-* [Inotify instructions](https://youtrack.jetbrains.com/articles/IDEA-A-2/Inotify-Watches-Limit)
+- [Inotify instructions](https://youtrack.jetbrains.com/articles/IDEA-A-2/Inotify-Watches-Limit)
 
 ```bash
 $ echo '
@@ -336,7 +336,7 @@ $ sudo sysctl -p
 
 ### Temporarily change the date/time using timedatectl
 
-* [Wiki](https://wiki.archlinux.org/title/Time)
+- [Wiki](https://wiki.archlinux.org/title/Time)
 
 ```bash
 timedatectl set-ntp false
@@ -347,7 +347,7 @@ timedatectl set-ntp true
 
 ### Wipe storage device using hdparm
 
-* [Howto](https://wiki.archlinux.org/title/SSD_memory_cell_clearing)
+- [Howto](https://wiki.archlinux.org/title/SSD_memory_cell_clearing)
 
 n.b. The BIOS freezes drives at boot, and a frozen drive rejects both commands below. Check for `frozen` in the `hdparm -I` output; a suspend/resume cycle clears it.
 
@@ -371,7 +371,7 @@ Add the following to `/etc/sudoers.d/power`:
 
 ### Upgrade to the latest kernel
 
-* [How to update kernel to the latest mainline](https://askubuntu.com/questions/119080/how-to-update-kernel-to-the-latest-mainline-version-without-any-distro-upgrade/142001#142000)
+- [How to update kernel to the latest mainline](https://askubuntu.com/questions/119080/how-to-update-kernel-to-the-latest-mainline-version-without-any-distro-upgrade/142001#142000)
 
 n.b. HWE is the supported path and needs no third-party packages; reach for a mainline build only when you need a fix that hasn't landed in HWE yet, and compile only when you need a config change no prebuilt kernel offers.
 
@@ -393,7 +393,7 @@ sudo apt install linux-image-generic-hwe-24.04
 
 #### Compile your own kernel
 
-* [Building all Ubuntu extra modules - kernel compilation](https://forum.level1techs.com/t/building-all-ubuntu-extra-modules-kernel-compilation/224734)
+- [Building all Ubuntu extra modules - kernel compilation](https://forum.level1techs.com/t/building-all-ubuntu-extra-modules-kernel-compilation/224734)
 
 ```bash
 # Download and extract the kernel source
@@ -442,11 +442,11 @@ apt purge \
 
 ### Install kernel module (driver) for Realtek r8125 2.5G ethernet
 
-* [Realtek PCIe FE / GBE / 2.5G / 5G Ethernet Family Controller Software](https://www.realtek.com/Download/List?cate_id=584)
-* [x870 ethernet/bluetooth drivers](https://www.reddit.com/r/linux4noobs/comments/1g6wyzb/x870_ethernetbluetooth_drivers/)
-  
+- [Realtek PCIe FE / GBE / 2.5G / 5G Ethernet Family Controller Software](https://www.realtek.com/Download/List?cate_id=584)
+- [x870 ethernet/bluetooth drivers](https://www.reddit.com/r/linux4noobs/comments/1g6wyzb/x870_ethernetbluetooth_drivers/)
+
 ```bash
-sudo apt install linux-headers-$(uname -r) 
+sudo apt install linux-headers-$(uname -r)
 sudo apt install build-essential debmake debhelper devscripts dkms
 git clone https://github.com/awesometic/realtek-r8125-dkms.git
 cd realtek-r8125-dkms/
@@ -456,11 +456,11 @@ sudo modprobe r8125
 
 ### Install AMD GPU DKMS kernel module (driver)
 
-* [AMD GPU drivers](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/install-overview.html)
-  * [Kernel version compatibility](https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html#operating-systems-and-kernel-versions)
-* [AMD Quick start installation guide on Ubuntu](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html)
-* [AMD Running ROCm Docker containers](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/how-to/docker.html)
-* [ArchWiki](https://wiki.archlinux.org/title/AMDGPU#Manually)
+- [AMD GPU drivers](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/install-overview.html)
+  - [Kernel version compatibility](https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html#operating-systems-and-kernel-versions)
+- [AMD Quick start installation guide on Ubuntu](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html)
+- [AMD Running ROCm Docker containers](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/how-to/docker.html)
+- [ArchWiki](https://wiki.archlinux.org/title/AMDGPU#Manually)
 
 1. Navigate to [repo.radeon.com/amdgpu-install/latest/ubuntu/noble/](https://repo.radeon.com/amdgpu-install/latest/ubuntu/noble/) and get a link to the latest `.deb` file
 2. Continue with the instructions below:
@@ -488,7 +488,7 @@ amdgpu-install
 
 ## Debugging and troubleshooting
 
-* [LiveCdRecovery](https://help.ubuntu.com/community/LiveCdRecovery) - Chroot an Ubuntu ISO on a USB drive
+- [LiveCdRecovery](https://help.ubuntu.com/community/LiveCdRecovery) - Chroot an Ubuntu ISO on a USB drive
 
 ### Fix broken grub install
 
@@ -514,7 +514,7 @@ reboot
 
 ### apt update 404
 
-* [StackOverflow](https://askubuntu.com/questions/549777/getting-404-not-found-errors-when-doing-sudo-apt-get-update)
+- [StackOverflow](https://askubuntu.com/questions/549777/getting-404-not-found-errors-when-doing-sudo-apt-get-update)
 
 This error occurs when running `apt update` on an unsupported version of Ubuntu, whose repositories have been moved to old-releases.ubuntu.com.
 
@@ -547,7 +547,7 @@ sudo systemctl reload apparmor
 
 ### gnome-control-center segmentation fault on startup
 
-* [StackOverflow](https://askubuntu.com/a/1356965)
+- [StackOverflow](https://askubuntu.com/a/1356965)
 
 This can be caused by accessing the "Sound" section/tab of Gnome Control Center on an installation provisioned by [ansible-ctrl](https://github.com/andornaut/ansible-ctrl).
 
@@ -557,7 +557,7 @@ rm -rf .config/dconf/
 
 ### SSH RSA authentication is not working
 
-* [StackOverflow](https://askubuntu.com/questions/1404049/ssh-without-password-does-not-work-after-upgrading-from-18-04-to-22-04)
+- [StackOverflow](https://askubuntu.com/questions/1404049/ssh-without-password-does-not-work-after-upgrading-from-18-04-to-22-04)
 
 RSA SHA-1 is deprecated starting in Ubuntu 22.04. Re-enable it by adding the following
 to `/etc/ssh/ssh_config`:

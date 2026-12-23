@@ -3,7 +3,7 @@
 ## Change homedir encryption password
 
 ```bash
-$ ecryptfs-mount-private 
+$ ecryptfs-mount-private
 $ ecryptfs-unwrap-passphrase  >  ~/.ecryptfs/unwrapped-passphrase
 # Re-wrap the mount passphrase with the new login password
 $ ecryptfs-rewrap-passphrase ~/.ecryptfs/wrapped-passphrase
@@ -12,7 +12,7 @@ $ ecryptfs-rewrap-passphrase ~/.ecryptfs/wrapped-passphrase
 ## Encrypt storage device
 
 ```bash
-# Format with: 
+# Format with:
 dd bs=512 count=4 if=/dev/urandom of=~/.private/disk-key iflag=fullblock
 cryptsetup luksFormat ${device}
 # Add key to existing

@@ -1,8 +1,8 @@
 # Ansible
 
-* [Jinja](https://jinja.palletsprojects.com/en/latest/)
-  * [Filters](https://jinja.palletsprojects.com/en/latest/templates/#list-of-builtin-filters)
-  * [Tests](https://jinja.palletsprojects.com/en/latest/templates/#list-of-builtin-tests)
+- [Jinja](https://jinja.palletsprojects.com/en/latest/)
+  - [Filters](https://jinja.palletsprojects.com/en/latest/templates/#list-of-builtin-filters)
+  - [Tests](https://jinja.palletsprojects.com/en/latest/templates/#list-of-builtin-tests)
 
 ## Run a playbook
 
@@ -36,7 +36,7 @@ ansible ${host} -m command -a 'uptime'
 
 ## Debugging
 
-* [Setup module docs](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/setup_module.html)
+- [Setup module docs](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/setup_module.html)
 
 ```bash
 # Display local facts

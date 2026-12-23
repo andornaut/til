@@ -1,25 +1,25 @@
 # Android
 
-* [APK Mirror](https://www.apkmirror.com/)
+- [APK Mirror](https://www.apkmirror.com/)
 
 ## Applications
 
-Name | Description
---- | ---
-[CDisplayEx](https://www.cdisplayex.com/) | Comic reader (.cbr files)
-GlassesOn | Pupillary distance calculator
-[OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn) | Unofficial OpenVPN client
-[prim-ftpd](https://github.com/wolpi/prim-ftpd) | FTP server
-[ReadEra](https://readera.org/) | Ebook reader
-[Solid Explorer](https://neatbytes.com/solidexplorer/) | File manager
-[TOwaste](https://www.toronto.ca/services-payments/recycling-organics-garbage/towaste-app/) | Find out what waste items go where, what bins to put out when, and where to donate used items or find a City of Toronto drop-off depot
-[VLC Media Player](https://www.videolan.org/vlc/) | Multimedia (audio & video) player
+| Name                                                                                        | Description                                                                                                                            |
+| ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| [CDisplayEx](https://www.cdisplayex.com/)                                                   | Comic reader (.cbr files)                                                                                                              |
+| GlassesOn                                                                                   | Pupillary distance calculator                                                                                                          |
+| [OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn)      | Unofficial OpenVPN client                                                                                                              |
+| [prim-ftpd](https://github.com/wolpi/prim-ftpd)                                             | FTP server                                                                                                                             |
+| [ReadEra](https://readera.org/)                                                             | Ebook reader                                                                                                                           |
+| [Solid Explorer](https://neatbytes.com/solidexplorer/)                                      | File manager                                                                                                                           |
+| [TOwaste](https://www.toronto.ca/services-payments/recycling-organics-garbage/towaste-app/) | Find out what waste items go where, what bins to put out when, and where to donate used items or find a City of Toronto drop-off depot |
+| [VLC Media Player](https://www.videolan.org/vlc/)                                           | Multimedia (audio & video) player                                                                                                      |
 
 ## ADB Debugging
 
-* [ADB tips and tricks](https://www.xda-developers.com/adb-tips-tricks/)
-* [HomeAssistant Android Debug Bridge setup](https://www.home-assistant.io/integrations/androidtv/#adb-setup)
-* [Intents](https://gist.github.com/mcfrojd/9e6875e1db5c089b1e3ddeb7dba0f304)
+- [ADB tips and tricks](https://www.xda-developers.com/adb-tips-tricks/)
+- [HomeAssistant Android Debug Bridge setup](https://www.home-assistant.io/integrations/androidtv/#adb-setup)
+- [Intents](https://gist.github.com/mcfrojd/9e6875e1db5c089b1e3ddeb7dba0f304)
 
 1. From the Android TV device: Navigate to Settings > About
 1. Scroll down to the bottom and click on "Build" until you see the message "You are now a developer!"
@@ -80,13 +80,13 @@ am start -a android.intent.action.VIEW -d rtsp://example.com:8554/birdseye -n or
 
 ## Android TV / Google TV
 
-* [FLauncher](https://play.google.com/store/apps/details?id=me.efesser.flauncher&hl=en_CA)
+- [FLauncher](https://play.google.com/store/apps/details?id=me.efesser.flauncher&hl=en_CA)
 
 ### Projectivy Launcher
 
-* [GitHub](https://github.com/spocky/miproja1)
-* [Google Play](https://play.google.com/store/apps/details?id=com.spocky.projengmenu&hl=en_CA)
-* [XDA Forums](https://xdaforums.com/t/app-android-tv-projectivy-launcher.4436549/)
+- [GitHub](https://github.com/spocky/miproja1)
+- [Google Play](https://play.google.com/store/apps/details?id=com.spocky.projengmenu&hl=en_CA)
+- [XDA Forums](https://xdaforums.com/t/app-android-tv-projectivy-launcher.4436549/)
 
 #### Installation and setup
 
@@ -101,7 +101,7 @@ am start -a android.intent.action.VIEW -d rtsp://example.com:8554/birdseye -n or
 
 ###### Recommended: Install adb-auto-enable
 
-* [adb-auto-enable](https://github.com/mouldybread/adb-auto-enable)
+- [adb-auto-enable](https://github.com/mouldybread/adb-auto-enable)
 
 ###### Alternative: Manual ADB commands
 
@@ -139,12 +139,12 @@ The workaround is to disable "Projectivy Launcher" in Android's accessibility se
 
 ### YouTube app alternatives
 
-Name | Description
---- | ---
-[iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock) | A jailbreak tweak that implements the SponsorBlock API to skip sponsorships in YouTube videos
-[NewPipe](https://github.com/TeamNewPipe/NewPipe/) | A libre lightweight streaming front-end for Android
-[ReVanced](https://revanced.app) [/r/revancedapp/](https://www.reddit.com/r/revancedapp/) [microG (revanced fork)](https://github.com/revanced/gmscore) | YouTube app for Android with no ads, SponsorBlock integration, and video quality settings persistence
-[SmartTube GitHub](https://github.com/yuliskov/SmartTube) | An advanced player for set-top boxes and tvs running Android OS
+| Name                                                                                                                                                    | Description                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [iSponsorBlock](https://github.com/Galactic-Dev/iSponsorBlock)                                                                                          | A jailbreak tweak that implements the SponsorBlock API to skip sponsorships in YouTube videos         |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe/)                                                                                                      | A libre lightweight streaming front-end for Android                                                   |
+| [ReVanced](https://revanced.app) [/r/revancedapp/](https://www.reddit.com/r/revancedapp/) [microG (revanced fork)](https://github.com/revanced/gmscore) | YouTube app for Android with no ads, SponsorBlock integration, and video quality settings persistence |
+| [SmartTube GitHub](https://github.com/yuliskov/SmartTube)                                                                                               | An advanced player for set-top boxes and tvs running Android OS                                       |
 
 #### SmartTube
 
@@ -197,18 +197,18 @@ To launch apps via Home Assistant, configure a dashboard button:
       entity_id: remote.basement_tv
 ```
 
-App | Intent (Android 12) | Activity (Android 14)
---- | --- | ---
-AppleTV | com.apple.atve.sony.appletv/com.apple.atve.sony.appletv.MainActivity | <https://tv.apple.com>
-CBC Gem | ca.cbc.android.cbctv/tv.tou.android.home.views.activities.MainActivityTv | <https://gem.cbc.ca>
-CraveTV | ca.bellmedia.cravetv/axis.androidtv.sdk.app.MainActivity | <https://www.crave.ca>
-Disney+ | com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity | <https://www.disneyplus.com>
-NetFlix | com.netflix.ninja/.MainActivity | netflix://
-Prime Video | com.amazon.amazonvideo.livingroom/com.amazon.ignition.IgnitionActivity | <https://app.primevideo.com>
-SmartTube | com.liskovsoft.smarttubetv.beta/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity | <https://www.youtube.com>
-VLC | org.videolan.vlc/.StartActivity | vlc://
-YouTube | com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.ShellActivity | <https://www.youtube.com>
-YouTube Music | com.google.android.youtube.tvmusic/com.google.android.apps.youtube.tvmusic.activity.MainActivity | <https://www.youtube.com/music>
+| App           | Intent (Android 12)                                                                              | Activity (Android 14)           |
+| ------------- | ------------------------------------------------------------------------------------------------ | ------------------------------- |
+| AppleTV       | com.apple.atve.sony.appletv/com.apple.atve.sony.appletv.MainActivity                             | <https://tv.apple.com>          |
+| CBC Gem       | ca.cbc.android.cbctv/tv.tou.android.home.views.activities.MainActivityTv                         | <https://gem.cbc.ca>            |
+| CraveTV       | ca.bellmedia.cravetv/axis.androidtv.sdk.app.MainActivity                                         | <https://www.crave.ca>          |
+| Disney+       | com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity                               | <https://www.disneyplus.com>    |
+| NetFlix       | com.netflix.ninja/.MainActivity                                                                  | netflix://                      |
+| Prime Video   | com.amazon.amazonvideo.livingroom/com.amazon.ignition.IgnitionActivity                           | <https://app.primevideo.com>    |
+| SmartTube     | com.liskovsoft.smarttubetv.beta/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity         | <https://www.youtube.com>       |
+| VLC           | org.videolan.vlc/.StartActivity                                                                  | vlc://                          |
+| YouTube       | com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.ShellActivity          | <https://www.youtube.com>       |
+| YouTube Music | com.google.android.youtube.tvmusic/com.google.android.apps.youtube.tvmusic.activity.MainActivity | <https://www.youtube.com/music> |
 
 ### Digital audio output over optical / S/PDIF
 
@@ -231,11 +231,11 @@ ffprobe -v error -select_streams a \
 Three settings have to agree. Only the last one causes silence on its own, but
 the first two matter if the receiving device has no AC-3 or DTS decoder:
 
-Setting | Value | Reason
---- | --- | ---
-TV digital audio out (`settings get global sound_spdif_type` on MediaTek panels: `1` = PCM, `2` = bitstream) | PCM | most DACs and DSPs decode nothing but PCM
-VLC > Settings > Extra settings > Audio > Digital audio output (passthrough) | off | there is no bitstream form for multichannel AAC
-VLC > Settings > Extra settings > Advanced > Developer > Custom libVLC options | `--stereo-mode=1` | see below
+| Setting                                                                                                      | Value             | Reason                                          |
+| ------------------------------------------------------------------------------------------------------------ | ----------------- | ----------------------------------------------- |
+| TV digital audio out (`settings get global sound_spdif_type` on MediaTek panels: `1` = PCM, `2` = bitstream) | PCM               | most DACs and DSPs decode nothing but PCM       |
+| VLC > Settings > Extra settings > Audio > Digital audio output (passthrough)                                 | off               | there is no bitstream form for multichannel AAC |
+| VLC > Settings > Extra settings > Advanced > Developer > Custom libVLC options                               | `--stereo-mode=1` | see below                                       |
 
 `--stereo-mode` takes VLC's `AOUT_VAR_CHAN` values, where `1` is stereo. Restart
 VLC afterwards; libVLC options are read only at initialisation.

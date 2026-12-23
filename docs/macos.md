@@ -2,8 +2,8 @@
 
 ## Initial setup
 
-* [Install NVM on macOS](./javascript.md#install-nvm-on-macos)
-* [Install Ruby on macOS](./ruby.md#install-ruby-on-macos)
+- [Install NVM on macOS](./javascript.md#install-nvm-on-macos)
+- [Install Ruby on macOS](./ruby.md#install-ruby-on-macos)
 
 ```bash
 # n.b. svn is needed to install the font-source-code-pro cask
@@ -35,17 +35,17 @@ chsh -s /opt/homebrew/bin/bash
 
 Install these applications:
 
-* [Alacritty](https://github.com/alacritty/alacritty)
-* [Cursor](https://cursor.com/)
-* [Flameshot](https://flameshot.org) (Paid alternative to [Monosnap](https://monosnap.ai/))
-* [Kap](https://github.com/wulkano/Kap) - Screen recorder
-* [Karabiner Elements](https://karabiner-elements.pqrs.org/)
-* [Rectangle](https://rectangleapp.com/) (Paid version: [Hookshot](https://hookshot.app/))
-* [SketchyBar](https://github.com/FelixKratz/SketchyBar) - Status bar
-* [skhd](https://github.com/asmvik/skhd)
-* [superwhisper](https://superwhisper.com/)
-* [Visual Studio Code](https://code.visualstudio.com/)
-* [Yabai](https://github.com/asmvik/yabai) - Tiling window manager
+- [Alacritty](https://github.com/alacritty/alacritty)
+- [Cursor](https://cursor.com/)
+- [Flameshot](https://flameshot.org) (Paid alternative to [Monosnap](https://monosnap.ai/))
+- [Kap](https://github.com/wulkano/Kap) - Screen recorder
+- [Karabiner Elements](https://karabiner-elements.pqrs.org/)
+- [Rectangle](https://rectangleapp.com/) (Paid version: [Hookshot](https://hookshot.app/))
+- [SketchyBar](https://github.com/FelixKratz/SketchyBar) - Status bar
+- [skhd](https://github.com/asmvik/skhd)
+- [superwhisper](https://superwhisper.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Yabai](https://github.com/asmvik/yabai) - Tiling window manager
 
 ```bash
 brew install --appdir ~/Applications/ --no-quarantine alacritty flameshot karabiner-elements rectangle
@@ -87,41 +87,41 @@ killall Finder
 
 Meta keys:
 
-* Command ⌘
-* Shift ⇧
-* Option (Alt) ⌥
-* Control (Ctrl) ⌃
-* Caps Lock ⇪
-* Fn
+- Command ⌘
+- Shift ⇧
+- Option (Alt) ⌥
+- Control (Ctrl) ⌃
+- Caps Lock ⇪
+- Fn
 
-| Key combination | Description |
-| --- | --- |
-| Control Command Space | Open [Emoji Viewer](https://support.apple.com/en-ca/guide/mac-help/mchlp1560/mac) |
-| Command Shift . | [Show hidden files](https://osxdaily.com/2009/02/25/show-hidden-files-in-os-x/) |
-| Command n | New window |
-| Control Command q | Lock screen |
-| / | [Go to a directory](https://support.apple.com/en-ca/guide/mac-help/mchlp1236/mac) when focussed on a Finder window |
+| Key combination       | Description                                                                                                        |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Control Command Space | Open [Emoji Viewer](https://support.apple.com/en-ca/guide/mac-help/mchlp1560/mac)                                  |
+| Command Shift .       | [Show hidden files](https://osxdaily.com/2009/02/25/show-hidden-files-in-os-x/)                                    |
+| Command n             | New window                                                                                                         |
+| Control Command q     | Lock screen                                                                                                        |
+| /                     | [Go to a directory](https://support.apple.com/en-ca/guide/mac-help/mchlp1236/mac) when focussed on a Finder window |
 
 Rebind these shortcuts in System Settings > Keyboard > Shortcuts > Mission Control:
 
-| Key combination | Description |
-| --- | --- |
-| F3 | Mission Control |
-| ⌘ ← | Mission Control: Move left a space |
-| ⌘ → | Mission Control: Move right a space |
+| Key combination | Description                         |
+| --------------- | ----------------------------------- |
+| F3              | Mission Control                     |
+| ⌘ ←             | Mission Control: Move left a space  |
+| ⌘ →             | Mission Control: Move right a space |
 
 Add a "Paste and Match Style" shortcut in System Settings > Keyboards > Shortcuts > App Shortcuts
 
-Field|Value
----|---
-Application | All Applications
-Menu Title | Paste and Match Style
-Keyboard Shortcut | `⇧⌘V`
+| Field             | Value                 |
+| ----------------- | --------------------- |
+| Application       | All Applications      |
+| Menu Title        | Paste and Match Style |
+| Keyboard Shortcut | `⇧⌘V`                 |
 
 ## Customizations
 
-* [ChangeMenuBarColor](https://github.com/igorkulman/ChangeMenuBarColor)
-* [HazeOver](https://hazeover.com/) - Dim inactive windows
+- [ChangeMenuBarColor](https://github.com/igorkulman/ChangeMenuBarColor)
+- [HazeOver](https://hazeover.com/) - Dim inactive windows
 
 ### Reduce menu (top bar) transparency
 
@@ -130,8 +130,8 @@ Keyboard Shortcut | `⇧⌘V`
 
 ### Dock show/hide
 
-* [uBar](https://ubarapp.com/) - Dock alternative
-* [How to hide the dock](https://apple.stackexchange.com/a/298826)
+- [uBar](https://ubarapp.com/) - Dock alternative
+- [How to hide the dock](https://apple.stackexchange.com/a/298826)
 
 ```bash
 # Hide Dock
@@ -159,29 +159,29 @@ defaults write com.apple.dock no-bouncing -bool FALSE && killall Dock
 
 ### Disable CMD+h from hiding windows
 
-* [StackOverflow](https://superuser.com/a/1354665)
-* [@andornaut/dotfiles](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/karabiner/assets/complex_modifications/disable_command_h.json)
+- [StackOverflow](https://superuser.com/a/1354665)
+- [@andornaut/dotfiles](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/karabiner/assets/complex_modifications/disable_command_h.json)
 
 1. Install [Karabiner-elements](https://karabiner-elements.pqrs.org/)
 1. Import and enable the [Prevent unintended command-h hide window (rev 2)](https://ke-complex-modifications.pqrs.org/#disable_cmd_h_hide_window) "complex modification rule"
 
 ### Open Alacritty with CMD+Enter
 
-* [@andornaut/dotfiles](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/karabiner/assets/complex_modifications/open_alacritty.json)
+- [@andornaut/dotfiles](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/karabiner/assets/complex_modifications/open_alacritty.json)
 
 ```json
 {
-    "description": "CMD+Enter opens Alacritty",
-    "manipulators": [
-        {
-            "from": {
-                "key_code": "return_or_enter",
-                "modifiers": { "mandatory": ["command"] }
-            },
-            "to": [{ "shell_command": "open -n -a 'Alacritty.app'" }],
-            "type": "basic"
-        }
-    ]
+  "description": "CMD+Enter opens Alacritty",
+  "manipulators": [
+    {
+      "from": {
+        "key_code": "return_or_enter",
+        "modifiers": { "mandatory": ["command"] }
+      },
+      "to": [{ "shell_command": "open -n -a 'Alacritty.app'" }],
+      "type": "basic"
+    }
+  ]
 }
 ```
 
@@ -379,7 +379,7 @@ $ launchctl load ~/Library/LaunchAgents/dev.haim.display-switch.daemon.plist
 # $ launchctl unload ~/Library/LaunchAgents/dev.haim.display-switch.daemon.plist
 ```
 
-* [Linux support](https://github.com/haimgel/display-switch/pull/22)
+- [Linux support](https://github.com/haimgel/display-switch/pull/22)
 
 ```bash
 sudo apt install libudev-dev i2c-tools
@@ -393,9 +393,9 @@ sudo usermod ${USER} -aG i2c
 
 ### Increase maxfiles
 
-* [Blog](https://docs.riak.com/riak/kv/latest/using/performance/open-files-limit/index.html#mac-os-x-el-capitan)
-* [Facebook Watchman](https://facebook.github.io/watchman/docs/install.html#installing-on-os-x-via-homebrew)
-* [StackOverflow](https://apple.stackexchange.com/a/366319)
+- [Blog](https://docs.riak.com/riak/kv/latest/using/performance/open-files-limit/index.html#mac-os-x-el-capitan)
+- [Facebook Watchman](https://facebook.github.io/watchman/docs/install.html#installing-on-os-x-via-homebrew)
+- [StackOverflow](https://apple.stackexchange.com/a/366319)
 
 n.b. `ulimit` takes a single limit, so `ulimit -n 65536 104857` sets both the soft and hard limit to 65536 and discards the second number without an error. Set them separately.
 
@@ -411,7 +411,7 @@ END
 
 ### Bypass macOS app installation restrictions
 
-* [gon - CLI library for macOS Notarization](https://github.com/mitchellh/gon)
+- [gon - CLI library for macOS Notarization](https://github.com/mitchellh/gon)
 
 ```bash
 xattr -d com.apple.quarantine /Applications/...app
@@ -419,7 +419,7 @@ xattr -d com.apple.quarantine /Applications/...app
 
 ### Fix OpenSSL errors
 
-* [Bundler SSL Guide](https://bundler.io/guides/rubygems_tls_ssl_troubleshooting_guide.html#troubleshooting-certificate-errors)
+- [Bundler SSL Guide](https://bundler.io/guides/rubygems_tls_ssl_troubleshooting_guide.html#troubleshooting-certificate-errors)
 
 ```bash
 curl -Lks 'https://raw.githubusercontent.com/rubygems/ruby-ssl-check/master/check.rb' | ruby
@@ -456,7 +456,7 @@ After installing [RODE Connect](https://rode.com/software/rode-connect) - in ord
 
 ### Restart audio system
 
-* [StackOverflow](https://superuser.com/a/1656587)
+- [StackOverflow](https://superuser.com/a/1656587)
 
 ```bash
 sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod
@@ -464,8 +464,8 @@ sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod
 
 ### External monitor flickers
 
-* [MacRumors](https://forums.macrumors.com/threads/variable-refresh-rate-freesync-gsync-flicker.2320463/)
-* [Reddit](https://www.reddit.com/r/MacOS/comments/qg9qki/updated_to_monterey_monitor_is_flickering_help/)
+- [MacRumors](https://forums.macrumors.com/threads/variable-refresh-rate-freesync-gsync-flicker.2320463/)
+- [Reddit](https://www.reddit.com/r/MacOS/comments/qg9qki/updated_to_monterey_monitor_is_flickering_help/)
 
 If your monitor supports Variable Refresh Rate (VRR), such as AMD FreeSync or nVidia Gsync,
 then VRR will be enabled in System Preferences > Displays, which may cause flickering.

@@ -1,10 +1,10 @@
 # NPM
 
-* [./JavaScript](./javascript.md)
+- [./JavaScript](./javascript.md)
 
 ## Install Node and NPM using NVM
 
-* [NVM](https://github.com/nvm-sh/nvm)
+- [NVM](https://github.com/nvm-sh/nvm)
 
 ```bash
 nvm install --lts
@@ -29,8 +29,8 @@ npm ls ${package}
 
 ## Linking
 
-* [npm config - prefix](https://docs.npmjs.com/misc/config/)
-* [npm link](https://docs.npmjs.com/cli/link/)
+- [npm config - prefix](https://docs.npmjs.com/misc/config/)
+- [npm link](https://docs.npmjs.com/cli/link/)
 
 ```bash
 # Install global packages into a ${USER}-owned directory
@@ -48,9 +48,9 @@ npm link foo
 
 ## Publishing
 
-* [npm config - commit-hooks](https://docs.npmjs.com/misc/config/)
-* [npm publish](https://docs.npmjs.com/cli/publish/)
-* [npm version](https://docs.npmjs.com/cli/version/)
+- [npm config - commit-hooks](https://docs.npmjs.com/misc/config/)
+- [npm publish](https://docs.npmjs.com/cli/publish/)
+- [npm version](https://docs.npmjs.com/cli/version/)
 
 ```bash
 # Do not run commit-hooks which may try to format package.json (husky -> prettier)

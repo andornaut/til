@@ -18,7 +18,7 @@ lspci
 
 ## Firmware
 
-* [Linux Vendor Firmware Service (fwupd)](https://fwupd.org/lvfs/docs/users) | [ArchWiki](https://wiki.archlinux.org/title/Fwupd)
+- [Linux Vendor Firmware Service (fwupd)](https://fwupd.org/lvfs/docs/users) | [ArchWiki](https://wiki.archlinux.org/title/Fwupd)
 
 ```bash
 fwupdmgr get-devices
@@ -35,9 +35,9 @@ Run [mprime](https://www.mersenne.org/download/) and monitor system temperatures
 
 ## Webcam
 
-* [Arch wiki](https://wiki.archlinux.org/title/Webcam_setup)
-* [v4l2-ctl](https://manpages.ubuntu.com/manpages/noble/man1/v4l2-ctl.1.html)
-* [udev rules example](https://wiki.archlinux.org/title/Udev#udev_rule_example)
+- [Arch wiki](https://wiki.archlinux.org/title/Webcam_setup)
+- [v4l2-ctl](https://manpages.ubuntu.com/manpages/noble/man1/v4l2-ctl.1.html)
+- [udev rules example](https://wiki.archlinux.org/title/Udev#udev_rule_example)
 
 Update settings
 
@@ -77,7 +77,7 @@ udevadm trigger
 
 ## Make USB audio device the default
 
-* [Arch wiki](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture#Set_the_default_sound_card)
+- [Arch wiki](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture#Set_the_default_sound_card)
 
 ```bash
 sudo sed -i 's/\(options snd-usb-audio index.*\)/#\1/g' \
@@ -86,8 +86,8 @@ sudo sed -i 's/\(options snd-usb-audio index.*\)/#\1/g' \
 
 ## Pulseaudio: set default headphone output
 
-* [StackOverflow](https://unix.stackexchange.com/questions/175930/change-default-port-for-pulseaudio-line-out-not-headphones)
-* [pulseaudio-ctl](https://github.com/graysky2/pulseaudio-ctl)
+- [StackOverflow](https://unix.stackexchange.com/questions/175930/change-default-port-for-pulseaudio-line-out-not-headphones)
+- [pulseaudio-ctl](https://github.com/graysky2/pulseaudio-ctl)
 
 ```bash
 pactl set-sink-port 0 analog-output-headphones
@@ -101,8 +101,8 @@ sudo alsactl store
 
 ## Fan control
 
-* [StackOverflow](https://askubuntu.com/questions/22108/how-to-control-fan-speed)
-* [fancontrol_gui](https://github.com/Maldela/fancontrol-gui)
+- [StackOverflow](https://askubuntu.com/questions/22108/how-to-control-fan-speed)
+- [fancontrol_gui](https://github.com/Maldela/fancontrol-gui)
 
 ```bash
 sudo apt-get install lm-sensors fancontrol

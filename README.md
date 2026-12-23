@@ -14,6 +14,7 @@ bundle exec rake
 
 ## Table of contents
 
+<!-- prettier-ignore-start -->
 <!-- mdtoc -->
 * [3D Printing](docs/3d-printing.md#3d-printing)
   * [Communities](docs/3d-printing.md#communities)
@@ -510,6 +511,7 @@ bundle exec rake
   * [Find the program that grabbed a key combination](docs/xorg.md#find-the-program-that-grabbed-a-key-combination)
   * [Mouse cursor theme](docs/xorg.md#mouse-cursor-theme)
 <!-- mdtoc-end -->
+<!-- prettier-ignore-end -->
 
 Table of contents generated using [mdtoc](https://github.com/andornaut/mdtoc).
 

@@ -1,8 +1,8 @@
 # Git
 
-* [On undoing, fixing, or removing commits in git](https://sethrobertson.github.io/GitFixUm/fixup.html)
+- [On undoing, fixing, or removing commits in git](https://sethrobertson.github.io/GitFixUm/fixup.html)
 
-* [Clean-up outdated branches](https://railsware.com/blog/git-clean-up-in-local-and-remote-branches/)
+- [Clean-up outdated branches](https://railsware.com/blog/git-clean-up-in-local-and-remote-branches/)
 
 ---
 
@@ -58,7 +58,7 @@ git branch -D un-merged-branch-name
 
 ### Prune tracking branches
 
-* [Fix `error: cannot lock ref`](https://stackoverflow.com/a/62429686)
+- [Fix `error: cannot lock ref`](https://stackoverflow.com/a/62429686)
 
 ```bash
 git gc --prune=now
@@ -171,7 +171,7 @@ n.b. `git gc --prune=now` (above) discards them, so don't run it while you're st
 
 ### Undo commits
 
-* [How-to](https://docs.gitlab.com/topics/git/numerous_undo_possibilities_in_git/)
+- [How-to](https://docs.gitlab.com/topics/git/numerous_undo_possibilities_in_git/)
 
 ```bash
 # Revert a merge commit
@@ -180,8 +180,8 @@ git revert -m 1 ${MERGE_COMMIT_SHA}
 
 ### Get default branch name
 
-* [Stackoverflow](https://stackoverflow.com/questions/28666357/git-how-to-get-default-branch)
-* [Dotfiles Git config](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/git/config)
+- [Stackoverflow](https://stackoverflow.com/questions/28666357/git-how-to-get-default-branch)
+- [Dotfiles Git config](https://github.com/andornaut/dotfiles/blob/main/root/%24HOME/.config/git/config)
 
 ```json
 [alias]
@@ -198,24 +198,25 @@ git remote set-head origin --auto
 
 ## Github
 
-* [GitHub markdown tricks](https://notes.aliciasykes.com/36402/github-markdown-tricks)
+- [GitHub markdown tricks](https://notes.aliciasykes.com/36402/github-markdown-tricks)
 
 ### Collapsible section markdown
 
-* [Gist](https://gist.github.com/joyrexus/16041f2426450e73f5df9391f7f7ae5f)
+- [Gist](https://gist.github.com/joyrexus/16041f2426450e73f5df9391f7f7ae5f)
 
 ```html
-<details><summary>Click here to expand</summary>
+<details>
+  <summary>Click here to expand</summary>
 
-This section is hidden until the above is clicked.
+  This section is hidden until the above is clicked.
 </details>
 ```
 
 ### Search
 
-* [GitHub searching-issues-and-pull-requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
-* [GitHub using-search-to-filter-issues-and-pull-requests](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests)
-* [GitHub Filtering and searching issues and pull requests](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests)
+- [GitHub searching-issues-and-pull-requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
+- [GitHub using-search-to-filter-issues-and-pull-requests](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests)
+- [GitHub Filtering and searching issues and pull requests](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests)
 
 ```text
 # What
@@ -233,17 +234,17 @@ reviewed-by:andornaut
 reviewed-by:andornaut -author:andornaut
 
 # Date/time
-created:>=2024-12-31 
+created:>=2024-12-31
 merged:2024-01-01..2024-12-31
 ```
 
 **Example searches:**
 
-* [Pull requests `org:wmgtech is:pr author:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+author%3Aandornaut)
-* [Pull requests `org:wmgtech is:pr involves:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+involves%3Aandornaut)
-* [Pull requests `org:wmgtech is:pr reviewed-by:andornaut -author:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+reviewed-by%3Aandornaut+-author%3Aandornaut)
+- [Pull requests `org:wmgtech is:pr author:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+author%3Aandornaut)
+- [Pull requests `org:wmgtech is:pr involves:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+involves%3Aandornaut)
+- [Pull requests `org:wmgtech is:pr reviewed-by:andornaut -author:andornaut`](https://github.com/pulls?q=org%3Awmgtech+is%3Apr+reviewed-by%3Aandornaut+-author%3Aandornaut)
 
 ### Tips
 
-* [Configure schedule reminders for PR reviews and other things](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-your-scheduled-reminders)
-* Add a `.patch` extension to a GitHub commit, diff, or PR URL to download a raw git patch, eg. <https://github.com/andornaut/til/commit/5bbb06b4ce76443f9217546ee57738ae2ab4cd9a.patch>
+- [Configure schedule reminders for PR reviews and other things](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-your-scheduled-reminders)
+- Add a `.patch` extension to a GitHub commit, diff, or PR URL to download a raw git patch, eg. <https://github.com/andornaut/til/commit/5bbb06b4ce76443f9217546ee57738ae2ab4cd9a.patch>

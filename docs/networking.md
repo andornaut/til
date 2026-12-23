@@ -1,6 +1,6 @@
 # Networking
 
-* [./Ubuntu](./ubuntu.md)
+- [./Ubuntu](./ubuntu.md)
 
 ## Netplan
 
@@ -20,7 +20,7 @@ sudo ip link set up enp9s0
 
 ## Install and configure NetworkManager
 
-* [Permanently configuring a device as unmanaged in NetworkManager](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/configuring-networkmanager-to-ignore-certain-devices_configuring-and-managing-networking#permanently-configuring-a-device-as-unmanaged-in-networkmanager_configuring-networkmanager-to-ignore-certain-devices)
+- [Permanently configuring a device as unmanaged in NetworkManager](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/configuring-networkmanager-to-ignore-certain-devices_configuring-and-managing-networking#permanently-configuring-a-device-as-unmanaged-in-networkmanager_configuring-networkmanager-to-ignore-certain-devices)
 
 Install Network Manager:
 
@@ -87,7 +87,7 @@ $ sudo systemctl restart NetworkManager
 
 ## List DNS servers
 
-* [StackOverflow](https://unix.stackexchange.com/a/77633)
+- [StackOverflow](https://unix.stackexchange.com/a/77633)
 
 `/etc/resolv.conf` often lists a local caching nameserver
 
@@ -115,7 +115,7 @@ n.b. `dig` talks to the nameserver directly, so it ignores `/etc/hosts` and nssw
 
 ## Show processes listening or connecting to the network
 
-* [Find out what processes are making network connections](https://shallowsky.com/blog/linux/monitor-net-connections.html)
+- [Find out what processes are making network connections](https://shallowsky.com/blog/linux/monitor-net-connections.html)
 
 ```bash
 # Alternatives
@@ -130,7 +130,7 @@ ss -tpla
 ssh -vL 8443:webserver.example.com:443 -Nf jumpbox.example.com
 ```
 
-* [Explain shell](https://explainshell.com/explain?cmd=ssh++-vL+8443%3Awebserver.example.com%3A443+-Nf+jumpbox.example.com)
+- [Explain shell](https://explainshell.com/explain?cmd=ssh++-vL+8443%3Awebserver.example.com%3A443+-Nf+jumpbox.example.com)
 
 ## nmcli
 
@@ -157,7 +157,7 @@ sudo iwconfig wlan0 txpower 2dBm
 
 ## Serial console
 
-* [Howto](https://opensource.com/article/20/5/tio-linux)
+- [Howto](https://opensource.com/article/20/5/tio-linux)
 
 ```bash
 sudo dmesg |grep -E 'tty(S|U)'

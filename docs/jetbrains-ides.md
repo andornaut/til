@@ -1,6 +1,6 @@
 # JetBrains IDEs
 
-* [Tips and tricks (PhpStorm)](https://masteringphpstorm.com/tips-and-tricks)
+- [Tips and tricks (PhpStorm)](https://masteringphpstorm.com/tips-and-tricks)
 
 ## Colors
 
@@ -38,7 +38,7 @@ You can also [increase the memory limits](https://www.jetbrains.com/help/idea/in
 
 ## Avoid error when editing files on Nix filesystems
 
-* [JetBrains support](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000111590-Cannot-save-files)
+- [JetBrains support](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000111590-Cannot-save-files)
 
 1. Navigate to: Preferences -> Appearance and behavior -> System Settings
 1. Disable "Backup files before saving"
@@ -55,7 +55,7 @@ prettier-eslint
 
 ## Shortcuts
 
-Keys | Description
---- | ---
-F2, Shift+F2 | Navigate to next/previous error
-CTRL+SHIFT+A | Search for action or option name
+| Keys         | Description                      |
+| ------------ | -------------------------------- |
+| F2, Shift+F2 | Navigate to next/previous error  |
+| CTRL+SHIFT+A | Search for action or option name |

@@ -6,19 +6,19 @@
 psql -h ${host} -U ${user} -d ${database}
 ```
 
-Meta-command | Description
---- | ---
-`\l` | List databases
-`\c ${database}` | Connect to another database
-`\dt` | List tables
-`\d ${table}` | Describe a table, including its indexes and constraints
-`\du` | List roles
-`\dn` | List schemas
-`\x` | Toggle expanded output, which prints one column per line
-`\timing` | Toggle query timing
-`\e` | Edit the current query in $EDITOR
-`\?` | List meta-commands
-`\q` | Quit
+| Meta-command     | Description                                              |
+| ---------------- | -------------------------------------------------------- |
+| `\l`             | List databases                                           |
+| `\c ${database}` | Connect to another database                              |
+| `\dt`            | List tables                                              |
+| `\d ${table}`    | Describe a table, including its indexes and constraints  |
+| `\du`            | List roles                                               |
+| `\dn`            | List schemas                                             |
+| `\x`             | Toggle expanded output, which prints one column per line |
+| `\timing`        | Toggle query timing                                      |
+| `\e`             | Edit the current query in $EDITOR                        |
+| `\?`             | List meta-commands                                       |
+| `\q`             | Quit                                                     |
 
 ## Show database and relation sizes
 
@@ -50,10 +50,10 @@ SELECT * FROM pg_catalog.pg_shadow;
 
 ```sql
 # PostgreSQL version >= 9.2
-SELECT pg_terminate_backend(pg_stat_activity.pid) FROM pg_stat_activity 
+SELECT pg_terminate_backend(pg_stat_activity.pid) FROM pg_stat_activity
   WHERE datname = 'DATABASE_NAME'
   AND pid <> pg_backend_pid();
-  
+
 # PostgreSQL version < 9.2
 SELECT pg_terminate_backend(procpid) FROM pg_stat_activity WHERE datname = 'DATABASE_NAME';
 ```
@@ -62,7 +62,7 @@ SELECT pg_terminate_backend(procpid) FROM pg_stat_activity WHERE datname = 'DATA
 
 ```sql
 SELECT max_conn,superuser_reserved AS "reserved for superuser",used
-FROM 
+FROM
   (SELECT count(*) used FROM pg_stat_activity) t1,
   (SELECT setting::int superuser_reserved FROM pg_settings WHERE name=$$superuser_reserved_connections$$) t2,
   (SELECT setting::int max_conn FROM pg_settings WHERE name=$$max_connections$$) t3;

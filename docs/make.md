@@ -12,13 +12,13 @@ action:
  @:
 ```
 
-> ``filter-out`` is a function that removes some elements from a list. So ``$(filter-out bar, foo bar baz)`` returns ``foo baz``
+> `filter-out` is a function that removes some elements from a list. So `$(filter-out bar, foo bar baz)` returns `foo baz`
 >
-> ``$@`` is an automatic variable for the name of the target of the rule, in this case "action"
+> `$@` is an automatic variable for the name of the target of the rule, in this case "action"
 >
-> ``%:`` is a rule which matches any task name  
+> `%:` is a rule which matches any task name
 >
-> ``@:`` is a no-op recipe
+> `@:` is a no-op recipe
 
 n.b. Recipe lines must be indented with a TAB, not spaces
 
@@ -41,5 +41,5 @@ make -p -n
 .PHONY: build test clean
 ```
 
-> A target that isn't a file must be declared ``.PHONY``, otherwise make treats a file of the same
+> A target that isn't a file must be declared `.PHONY`, otherwise make treats a file of the same
 > name as the target's output and skips the recipe as "up to date"

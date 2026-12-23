@@ -1,14 +1,14 @@
 # systemd
 
-* [./Gnome](./gnome.md)
-* [./Ubuntu](./ubuntu.md)
-* [./Xorg](./xorg.md)
-* [Debug unit cycles](https://unix.stackexchange.com/questions/193714/generic-methodology-to-debug-ordering-cycles-in-systemd)
+- [./Gnome](./gnome.md)
+- [./Ubuntu](./ubuntu.md)
+- [./Xorg](./xorg.md)
+- [Debug unit cycles](https://unix.stackexchange.com/questions/193714/generic-methodology-to-debug-ordering-cycles-in-systemd)
 
 ## systemctl commands
 
-* [Manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)
-* [Digital ocean how-to](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+- [Manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)
+- [Digital ocean how-to](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 
 ```bash
 # Reload unit files
@@ -93,7 +93,7 @@ journalctl --vacuum-time=1w
 
 ### Remove service
 
-* [Stackoverflow](https://superuser.com/a/936976)
+- [Stackoverflow](https://superuser.com/a/936976)
 
 ```bash
 service=example.service

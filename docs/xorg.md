@@ -1,12 +1,12 @@
 # Xorg
 
-* [./Gnome](./gnome.md)
-* [./Systemd](./systemd.md)
-* [./Ubuntu](./ubuntu.md)
+- [./Gnome](./gnome.md)
+- [./Systemd](./systemd.md)
+- [./Ubuntu](./ubuntu.md)
 
 ## xrandr
 
-* [autorandr](https://github.com/phillipberndt/autorandr)
+- [autorandr](https://github.com/phillipberndt/autorandr)
 
 Disable external display
 
@@ -34,7 +34,7 @@ xrandr --output DP1-1 --auto --rotate left --left-of DP1-3 --primary
 
 ## xset
 
-* [ArchWiki](https://wiki.archlinux.org/title/Display_Power_Management_Signaling)
+- [ArchWiki](https://wiki.archlinux.org/title/Display_Power_Management_Signaling)
 
 Disable display power management
 

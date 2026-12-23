@@ -4,20 +4,20 @@
 
 Netgate SG-3100 can run out of memory when updating [Suricata](https://suricata.io/) or [pfBlocker-NG](https://docs.netgate.com/pfsense/en/latest/packages/pfblocker.html) rules. This can cause pfSense to hang until the kernel kills the offending process.
 
-* [Netgate forum](https://forum.netgate.com/topic/133913/can-i-put-more-memory-in-my-sg-3100?_=1609784043701&lang=en-US)
+- [Netgate forum](https://forum.netgate.com/topic/133913/can-i-put-more-memory-in-my-sg-3100?_=1609784043701&lang=en-US)
 
 1. Add this line to the file /etc/fstab
-```md99 none swap sw,file=/swapfile.bin 0 0```
+   `md99 none swap sw,file=/swapfile.bin 0 0`
 1. Create a blank file of size 1 GB:
-```dd if=/dev/zero of=/swapfile.bin bs=4096 count=262144```
+   `dd if=/dev/zero of=/swapfile.bin bs=4096 count=262144`
 1. Enable swap (or just reboot as a test):
-```swapon -a```
+   `swapon -a`
 1. Verify swap is enabled:
-```swapinfo```
+   `swapinfo`
 
 ## Domain Overrides over OpenVPN
 
-* [OPN Sense forums](https://forum.opnsense.org/index.php?topic=6750.msg29210#msg29210)
+- [OPN Sense forums](https://forum.opnsense.org/index.php?topic=6750.msg29210#msg29210)
 
 Set "Outgoing Network Interfaces" to "LAN"
 
@@ -25,13 +25,13 @@ Set "Outgoing Network Interfaces" to "LAN"
 
 ## VPN
 
-* [OpenVPN Site-to-Site Configuration Example with SSL/TLS](https://docs.netgate.com/pfsense/en/latest/recipes/openvpn-s2s-tls.html)
+- [OpenVPN Site-to-Site Configuration Example with SSL/TLS](https://docs.netgate.com/pfsense/en/latest/recipes/openvpn-s2s-tls.html)
 
 ### Remote access
 
-* [OpenVPN Client Export](https://docs.netgate.com/pfsense/en/latest/packages/openvpn-client-export.html)
-* [Installing the OpenVPN Client on Linux](https://docs.netgate.com/pfsense/en/latest/recipes/openvpn-ra-client-linux.html)
-* [OpenVPN Connect for Android](https://play.google.com/store/apps/details?id=net.openvpn.openvpn)
+- [OpenVPN Client Export](https://docs.netgate.com/pfsense/en/latest/packages/openvpn-client-export.html)
+- [Installing the OpenVPN Client on Linux](https://docs.netgate.com/pfsense/en/latest/recipes/openvpn-ra-client-linux.html)
+- [OpenVPN Connect for Android](https://play.google.com/store/apps/details?id=net.openvpn.openvpn)
 
 On the pfSense server:
 
@@ -57,10 +57,10 @@ On a client Android or iOS device:
 
 ## Fix boot loop
 
-* [Automatic filesystem check](https://docs.netgate.com/pfsense/en/latest/troubleshooting/filesystem-check.html)
+- [Automatic filesystem check](https://docs.netgate.com/pfsense/en/latest/troubleshooting/filesystem-check.html)
 
 1. Connect via [serial console](./networking.md#serial-console)
-   * Serial settings: 115200/8/N/1 with Flow Control=Off
+   - Serial settings: 115200/8/N/1 with Flow Control=Off
 1. Press SPACE key during kernel boot to drop to `loader>` prompt
 1. Run `boot -s` to boot into single user mode
 1. Run `/sbin/fsck_ufs -fy /` multiple times until the root partition reports as "clean"
