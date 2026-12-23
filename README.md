@@ -525,5 +525,5 @@ ShellCheck use separate pinned images. Each phase uses project source and dispos
 make check
 ```
 
-The full gate runs the declared lint checks. No test suite or build is declared.
+The full gate runs the declared lint checks and a Prettier format check. No test suite or build is declared.
 Verification does not run the table-of-contents task or change Git history.
